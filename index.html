@@ -135,11 +135,11 @@
       overflow-y: auto;
       flex: 1;
       line-height: 1.65;
-      text-align: justify;
     }
 
     .pane-middle .pane-body,
     .pane-right .pane-body {
+      text-align: justify;
       font-size: calc(0.95rem * var(--font-scale));
     }
 
@@ -171,6 +171,8 @@
       display: flex;
       justify-content: space-between;
       align-items: center;
+      font-style: normal;
+      text-align: left;
     }
 
     .topic-block {
@@ -188,6 +190,8 @@
       justify-content: space-between;
       align-items: center;
       gap: 6px;
+      font-style: normal;
+      text-align: left;
     }
 
     .topic-header:hover { background: #e8f0f9; }
@@ -206,6 +210,8 @@
       display: flex;
       justify-content: space-between;
       align-items: center;
+      font-style: normal;
+      text-align: left;
     }
 
     .subtopic-title:hover { background: #f9fbfe; }
@@ -226,6 +232,8 @@
       justify-content: space-between;
       gap: 6px;
       cursor: pointer;
+      font-style: normal;
+      text-align: left;
     }
 
     .case-item:hover { background: #eef4fb; }
@@ -273,19 +281,21 @@
     }
 
     .note-panel {
-      margin-top: 12px;
+      margin-top: 14px;
       background: #fff9db;
       border: 1px solid #f0d77b;
       border-radius: 6px;
-      padding: 8px;
+      padding: 10px;
+      text-align: left;
     }
 
     .note-panel textarea {
       width: 100%;
-      min-height: 90px;
+      min-height: 100px;
+      margin-top: 6px;
       border: 1px solid #e6cb66;
       border-radius: 4px;
-      padding: 6px;
+      padding: 8px;
       font-family: inherit;
       font-size: 0.9rem;
       background: #fffdf0;
@@ -358,9 +368,6 @@
   <div class="pane pane-middle">
     <div class="pane-header">
       <span id="overviewTitle">Topic Overview</span>
-      <div class="meta-bar">
-        <button id="pinNoteBtn" title="Toggle Post-it Note">📌 Note</button>
-      </div>
     </div>
     <div class="pane-body" id="overviewContainer">
       <p class="empty-state">Select a topic or subtopic on the left to load its overview from <code>Overviews/</code> or PDF from <code>PDFs/</code>.</p>
@@ -372,6 +379,7 @@
     <div class="pane-header">
       <span id="digestTitle">Case Digest</span>
       <div class="meta-bar">
+        <button id="pinNoteBtn" title="Toggle Case Digest Note">📌 Note</button>
         <button id="markReadBtn" title="Mark case as read">Mark as Read</button>
         <button id="copyRatioBtn" title="Copy Ratio Decidendi">Copy Ratio</button>
         <button id="nextCaseBtn" title="Go to next case">Next Case →</button>
@@ -458,28 +466,10 @@
     container.innerHTML = `<p class="empty-state">Loading <code>Overviews/${clean}.txt</code>...</p>`;
     const text = await fetchText(`Overviews/${clean}.txt`);
 
-    let html = "";
     if (text) {
-      html = `<div>${highlightArticles(text)}</div>`;
+      container.innerHTML = `<div>${highlightArticles(text)}</div>`;
     } else {
-      html = `<p class="empty-state">No overview file found at <code>Overviews/${clean}.txt</code>.</p>`;
-    }
-
-    const noteVal = state.notes[topicTitle] || "";
-    html += `
-      <div class="note-panel" id="notePanel" style="display:none;">
-        <strong>📌 Notes — ${topicTitle}</strong>
-        <textarea id="noteTextarea" placeholder="Type your study notes here...">${noteVal}</textarea>
-      </div>
-    `;
-    container.innerHTML = html;
-
-    const textarea = document.getElementById("noteTextarea");
-    if (textarea) {
-      textarea.addEventListener("input", () => {
-        state.notes[topicTitle] = textarea.value;
-        saveState();
-      });
+      container.innerHTML = `<p class="empty-state">No overview file found at <code>Overviews/${clean}.txt</code>.</p>`;
     }
   }
 
@@ -498,10 +488,29 @@
 
     container.innerHTML = `<p class="empty-state">Loading <code>digests/${clean}.txt</code>...</p>`;
     const text = await fetchText(`digests/${clean}.txt`);
+
+    let html = "";
     if (text) {
-      container.innerHTML = `<div id="digestText">${highlightArticles(text)}</div>`;
+      html = `<div id="digestText">${highlightArticles(text)}</div>`;
     } else {
-      container.innerHTML = `<p class="empty-state">No digest file found at <code>digests/${clean}.txt</code>.</p>`;
+      html = `<p class="empty-state">No digest file found at <code>digests/${clean}.txt</code>.</p>`;
+    }
+
+    const noteVal = state.notes[caseObj.id] || "";
+    html += `
+      <div class="note-panel" id="notePanel" style="display:none;">
+        <strong>📌 Case Notes — ${caseObj.title}</strong>
+        <textarea id="noteTextarea" placeholder="Type your notes for this case digest...">${noteVal}</textarea>
+      </div>
+    `;
+    container.innerHTML = html;
+
+    const textarea = document.getElementById("noteTextarea");
+    if (textarea) {
+      textarea.addEventListener("input", () => {
+        state.notes[caseObj.id] = textarea.value;
+        saveState();
+      });
     }
   }
 
@@ -756,4 +765,3 @@
 </script>
 </body>
 </html>
-
