@@ -1,1 +1,587 @@
+{
+  "course": "Basic Succession",
+  "courseCode": "JD 222",
+  "school": "Saint Louis University School of Law",
+  "parts": [
+    {
+      "part": "PART I - INTRODUCTION AND GENERAL PRINCIPLES",
+      "topics": [
+        {
+          "title": "I. Definition and Concept of Succession (A774-777, A1347, FC A84)",
+          "subtopics": [
+            {
+              "title": "A. Concept",
+              "cases": [
+                "Del Rosario vs. Ferrer, G.R. No. 187056, September 20, 2010",
+                "Maglasang vs. Heirs of Cabatingan, G.R. No. 131953, June 5, 2002",
+                "Austria Magat vs. CA, G.R. No. 106755, February 1, 2002",
+                "Vitug v. CA, 183 SCRA 755 (1990)"
+              ]
+            },
+            {
+              "title": "B. Causal Element of Succession (A777)",
+              "cases": [
+                "Ining vs. Vega, G.R. No. 174727 (2013)",
+                "Tabansora vs. Spouses Constantino, G.R. No. 196403 (2016)",
+                "Salvador vs. Sta. Maria, G.R. No. L-259252 (1967)",
+                "Uson vs. Del Rosario, 92 Phil. 530",
+                "Judge Advocate General vs. Gonzales, (CA), 48 Off. Gaz. 5329"
+              ]
+            },
+            {
+              "title": "C. Subjective Element of Succession (A775, 782)",
+              "cases": [
+                "Suiliong Co vs. Chio-Taysan, 12 Phil. 12",
+                "Intestate Estate of Petra V. Rosales, et al. vs. Rosales, G.R. No. L-40789, February 27, 1987",
+                "Neri vs. Akutin, 72 Phil. 322",
+                "Rodriguez vs. Ravilan, G.R. No. L-5343, September 16, 1910",
+                "Re: Intestate Estate of Rosales, G.R. No. L-40789, February 27, 1987",
+                "Opulencia vs. CA, G.R. No. 125835, July 30, 1998",
+                "Aggabao vs. CA, G.R. No. 146006, February 23, 2004",
+                "Ining vs. Vega, G.R. No. 174727, August 12, 2013"
+              ]
+            },
+            {
+              "title": "D. Objective Element of Succession (NCC A781, 1311)",
+              "cases": [
+                "Barreto vs. Tuazon, 59 Phil. 845",
+                "Jakosalem vs. Rafols, 73 Phil. 628",
+                "Osorio vs. Osorio, 41 Phil. 531",
+                "Lorenzo vs. Posadas, 64 Phil. 353",
+                "Uson vs. Del Rosario, 92 Phil. 530",
+                "Marabiles vs. Quito, 100 Phil. 64",
+                "Limjoco vs. Intestate Estate of Pedro Fragrante, G.R. No. L-770, April 27, 1948",
+                "Ledesma vs. McLuchlin, 66 Phil. 547",
+                "Litonjua vs. Montilla, 90 Phil. 757",
+                "Conde vs. Abaya, 13 Phil. 249",
+                "Vda. de Carillo vs. Salak, 91 Phil. 265",
+                "Tabasondra vs. Spouses Constantino, G.R. No. 196403, December 7, 2016",
+                "Balus vs. Balus, G.R. No. 168970, January 15, 2010",
+                "Dela Merced vs. Dela Merced, G.R. No. 126707, February 25, 1999",
+                "Coronel vs. CA, G.R. No. 103577, October 7, 1996",
+                "Paulmitan vs. CA, G.R. No. 61584, November 25, 1992",
+                "Riofero vs. CA, G.R. No. 129008, January 13, 2004",
+                "Arayata vs. Joya, G.R. No. L-28067, March 10, 1928",
+                "Uy vs. Fernandez, G.R. No. 200612, April 5, 2017",
+                "Alvarez vs. IAC, G.R. No. L-68053, May 7, 1990",
+                "Estate of Llenado vs. Llenado, G.R. No. 145736, March 4, 2009"
+              ]
+            }
+          ]
+        },
+        {
+          "title": "II. Kinds of Succession (A778-780)",
+          "subtopics": [
+            {
+              "title": "A. Testamentary, B. Legal or Intestate, C. Mixed Succession",
+              "cases": [
+                "Macrohon vs. Saavedra, 51 Phil. 267"
+              ]
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "part": "PART II - TESTAMENTARY SUCCESSION",
+      "topics": [
+        {
+          "title": "I. Wills",
+          "subtopics": [
+            {
+              "title": "A. Wills in General (NCC A783-787)",
+              "cases": [
+                "Vitug v. CA, 183 SCRA 755 (1990)"
+              ]
+            },
+            {
+              "title": "B. Characteristics of a Will",
+              "cases": [
+                "Castañeda vs. Alemany, 3 Phil. 426",
+                "Seangio vs. Reyes, 508 SCRA 177 (2006)",
+                "Testate Estate of Aida Bambao v. Cosme Sekito, Jr., G.R. No. 237449, December 2, 2020",
+                "Roel P. Gaspi vs. Judge Maria Clarissa L. Pacis-Trinidad, G.R. No. 229010, November 23, 2020"
+              ]
+            },
+            {
+              "title": "C. Interpretation of Wills (A788-794)",
+              "cases": [
+                "Caneda vs. CA, G.R. No. 103554 (1993)",
+                "Abangan vs. Abangan, 40 Phil. 476",
+                "Avera vs. Garcia, 42 Phil. 145",
+                "Aldaba vs. Roque, 43 Phil. 379",
+                "Unson vs. Abella, 43 Phil. 494",
+                "In re Will of Tan Duico, 45 Phil. 807"
+              ]
+            },
+            {
+              "title": "D. Governing Law (NCC A15, 17, 795, 815-819, 829)",
+              "cases": [
+                "In re Will of Riosa, 39 Phil. 23",
+                "Bona vs. Briones, 38 Phil. 276",
+                "In re Estate of Johnson, 39 Phil. 156",
+                "Templeton vs. Babcock, 52 Phil. 130",
+                "Miciano vs. Brimo, 50 Phil. 867"
+              ]
+            },
+            {
+              "title": "E. Testamentary Capacity and Intent (A796-803)",
+              "cases": [
+                "Castañeda vs. Alemany, 3 Phil. 427",
+                "Pimentel vs. Palanca, 5 Phil. 436",
+                "Montanano vs. Suesa, 14 Phil. 676",
+                "Bagtas vs. Paguio, 22 Phil. 227",
+                "Baltazar vs. Laxa, 669 SCRA 249 (2012)",
+                "Torres and Lopez vs. Lopez, 48 Phil. 774",
+                "Lim vs. Chinco, G.R. No. 33592, March 31, 1931",
+                "Albornoz vs. Albornoz, G.R. No. L-7801, April 13, 1956",
+                "Gonzales vs. Gonzales, G.R. No. 159521, December 16, 2005",
+                "Bugnao vs. Ubag, 14 Phil. 163",
+                "Galvez vs. Galvez, 26 Phil. 243",
+                "Neyra vs. Neyra, 76 Phil. 485",
+                "Amata vs. Tablizo, 48 Phil. 485",
+                "Abquilan vs. Abquilan, 49 Phil. 450",
+                "Baltazar, et al. v. Laxa, G.R. No. 174489, April 11, 2012"
+              ]
+            },
+            {
+              "title": "F. Forms of Wills (A804-814)",
+              "cases": [
+                "Lee vs. Tambago, 544 SCRA 393 (2008)",
+                "Castañeda vs. Alemany, 3 Phil. 427",
+                "Laurel vs. Tapia, G.R. No. L-19079, January 15, 1923",
+                "Acop vs. Piraso, G.R. No. L-28946, January 16, 1929",
+                "Testate Estate of De Pano vs. De Vidal, G.R. No. L-2862, April 21, 1952",
+                "Javellana vs. Javellana, 106 Phil. 1073",
+                "Abangan vs. Abangan, 40 Phil. 476",
+                "Gonzales vs. Laurel, 45 Phil. 750",
+                "Reyes vs. Vidal, 91 Phil. 126",
+                "Abaya vs. Zalamero, G.R. No. L-3907, March 12, 1908",
+                "Leano vs. Leano, 30 Phil. 612",
+                "Balona vs. Abellana, G.R. No. 15153 (1960)",
+                "Garcia vs. Lacuesta, 90 Phil. 489 (1951)",
+                "Ex Parte Arcanas, G.R. No. 1708, August 24, 1905",
+                "In Re Will of Siason, G.R. No. L-4132, March 23, 1908",
+                "Ex Parte Santiago, 4 Phil. 692",
+                "Gonzales vs. Court of Appeals, 90 SCRA 183 (1979)",
+                "Molo-Pekson vs. Tanchuco, 100 Phil. 344",
+                "Cruz vs. Villasor, 54 SCRA 31 (1973)",
+                "Icasiano vs. Icasiano, G.R. No. L-18979 (1964)",
+                "In Re Will of Prieto, G.R. No. L-17761, April 28, 1922",
+                "In Re Estate of Saguinsin, G.R. No. L-15025, March 15, 1920",
+                "Avera vs. Garcia and Rodriguez, 42 Phil. 145",
+                "Martir vs. Martir, 70 Phil. 89",
+                "Aldaba vs. Roque, 43 Phil. 379",
+                "Unson vs. Abella, 43 Phil. 494",
+                "Nayre vs. Mojal, 47 Phil. 152",
+                "Taboada vs. Rosal, G.R. No. L-36033 (1982)",
+                "Caneda vs. Court of Appeals, G.R. No. 103554 (1993)",
+                "Cuevas vs. Achacoso, 88 Phil. 730",
+                "Gonzales vs. Gonzales, 90 Phil. 444",
+                "In re Will of Andrada, 42 Phil. 180",
+                "Probate of the Last Will and Testament of Enrique Lopez, G.R. No. 189984 (2012)",
+                "Lopez vs. Liboro, 81 Phil. 479",
+                "Dichicoso vs. Gorostiza, 57 Phil. 437",
+                "Merza vs. Porras, 93 Phil. 142",
+                "Testate of Alipio Abaja vs. Abaja, G.R. No. 147145 (2005)",
+                "Azuela vs. Court of Appeals, G.R. No. 122880 (2006)",
+                "Gonzales vs. Carungcong, G.R. Nos. L-3272-73, November 29, 1951",
+                "Cagro vs. Cagro, 92 Phil. 1032",
+                "In re Will of Siason, 10 Phil. 504",
+                "Yap Tua vs. Yap Ca Kuan, 27 Phil. 579",
+                "Nera vs. Rimando, 18 Phil. 451 (1911)",
+                "Jaboneta vs. Gustilo, G.R. No. 1641, January 19, 1906",
+                "Neyra vs. Neyra, 76 Phil. 296",
+                "Garcia vs. Vasquez, G.R. No. L-26884 (1970)",
+                "Roxas vs. De Jesus, G.R. No. L-38338 (1990)",
+                "Labrador vs. Court of Appeals, 184 SCRA 170 (1990)",
+                "Kalaw vs. Relova, 132 SCRA 237 (1984)",
+                "Gan vs. Yap, 104 Phil. 509",
+                "Azoala vs. Singson, 109 Phil. 102"
+              ]
+            },
+            {
+              "title": "G. Codicils and Incorporation by Reference (A825-827)",
+              "cases": []
+            },
+            {
+              "title": "H. Revocation of Wills and Testamentary Dispositions (A828-834)",
+              "cases": [
+                "Merza vs. Forras, 93 Phil. 142",
+                "Bustamante vs. Arevalo, 73 Phil. 635",
+                "Molo vs. Molo, 90 Phil. 37 (1952)",
+                "Kalaw vs. Relova, G.R. No. L-40207 (1984)",
+                "Diaz vs. De Leon, G.R. No. L-17714, May 31, 1922",
+                "Gago vs. Mamuyat, 49 Phil. 902",
+                "Lipana vs. Court of First Instance, 70 Phil. 365"
+              ]
+            },
+            {
+              "title": "I. Republication and Revival of Wills (A835-837)",
+              "cases": []
+            },
+            {
+              "title": "J. Allowance and Disallowance of Wills (A838-839)",
+              "cases": [
+                "Palaganas vs. Palaganas, 640 SCRA 538 (2011)",
+                "Manalo vs. Paredes, 47 Phil. 938",
+                "Gallanosa vs. Arcangel, 83 SCRA 676 (1978)",
+                "Baltazar vs. Laxa, 669 SCRA 249 (2012)",
+                "Dorotheo vs. Court of Appeals, G.R. No. 108581 (1999)",
+                "Nuguid vs. Nuguid, G.R. No. L-62952 (1985)",
+                "Silverio vs. Silverio, G.R. Nos. 208828-20 (2014)",
+                "Ernesto Guevara vs. Rosario Guevara, 98 Phil. 249",
+                "Rosario Guevara vs. Ernesto Guevara, 74 Phil. 479",
+                "Rodelas vs. Aranza, G.R. No. L-58509, December 7, 1982",
+                "Mercado vs. Santos, 66 Phil. 215",
+                "Cuizon vs. Remolete, 129 SCRA 45 (1984)",
+                "Barretto vs. Reyes, 98 Phil. 996",
+                "Pascual vs. De la Cruz, G.R. No. L-24819, May 30, 1969",
+                "Coso vs. Fernandez Deza, 42 Phil. 585",
+                "Ozaeta vs. Cuartero, 99 Phil. 1041"
+              ]
+            }
+          ]
+        },
+        {
+          "title": "II. Heirs",
+          "subtopics": [
+            {
+              "title": "A. Institution of Heirs",
+              "cases": [
+                "Cuison vs. Villanueva, 90 Phil. 850",
+                "Nable Jose vs. Uson, 27 Phil. 73",
+                "Austria vs. Reyes, 31 SCRA 754 (1970)",
+                "Nuguid vs. Nuguid, 17 SCRA 449 (1966)",
+                "Neri vs. Akutin, 72 Phil. 322",
+                "Morales vs. Olondriz, G.R. No. 198994 (2016)",
+                "Reyes vs. Barreto-Datu, 19 SCRA 85 (1967)",
+                "Aznar vs. Duncan, 17 SCRA 590 (1966)",
+                "Acain vs. IAC, 155 SCRA 100 (1987)",
+                "Flora L. Tubera-Balintec v. Heirs of Cesar L. Tubera, G.R. No. 235701, February 15, 2023",
+                "Nelfa Delfin Trinidad, et al. vs. Salvador G. Trinidad, G.R. No. 254695, December 6, 2023"
+              ]
+            },
+            {
+              "title": "B. Substitution of Heirs (A857-870)",
+              "cases": [
+                "PCIB vs. Escolin, 56 SCRA 266 (1974)",
+                "Crisologo vs. Singson, 4 SCRA 491",
+                "Palacios vs. Ramirez, 111 SCRA 704 (1982)",
+                "Perez vs. Garchitorena, G.R. No. 31703, February 13, 1930"
+              ]
+            }
+          ]
+        },
+        {
+          "title": "III. Conditional Testamentary Dispositions and Conditions with a Term (A871-885)",
+          "subtopics": [
+            {
+              "title": "A. Prohibited or Void Conditions (A872-875)",
+              "cases": [
+                "Morente vs. De La Santa, G.R. No. L-3891, December 19, 1907",
+                "Brimo vs. Brimo, G.R. No. L-22595, November 1, 1927",
+                "Testate of Maxima Santos vs. Buenaventura, G.R. No. L-22797, September 22, 1966",
+                "Acciano vs. Brimo, 50 Phil. 867",
+                "Bellis vs. Bellis, 20 SCRA 358",
+                "Santos vs. Buenaventura, 18 SCRA 47",
+                "Villaflor-Villanueva vs. Juico, 4 SCRA 550"
+              ]
+            },
+            {
+              "title": "B. Kinds of Conditions and Fulfillment (A876-881, 883)",
+              "cases": []
+            },
+            {
+              "title": "C. Conditions not to Transfer (A870)",
+              "cases": []
+            },
+            {
+              "title": "D. Modal Institutions (A882)",
+              "cases": [
+                "Rabadilla vs. Court of Appeals, 334 SCRA 522 (2000)"
+              ]
+            }
+          ]
+        },
+        {
+          "title": "IV. Legitimes (A886-914)",
+          "subtopics": [
+            {
+              "title": "A. Concept (A886, 904)",
+              "cases": []
+            },
+            {
+              "title": "B. Compulsory Heirs (A887)",
+              "cases": [
+                "Bartolome vs. SSS, G.R. No. 192531 (2014)",
+                "Paulino vs. Paulino, 3 SCRA 730",
+                "Noble vs. Noble, 18 SCRA 1104",
+                "Divinagracia vs. Rovira, 72 SCRA 307"
+              ]
+            },
+            {
+              "title": "C. Rules of Preference, Proximity, Division, Right of Representation",
+              "cases": []
+            },
+            {
+              "title": "D. Computation of Legitimes",
+              "cases": [
+                "Mateo vs. Lagua, G.R. No. L-26270, October 30, 1969",
+                "Vizconde vs. Court of Appeals, 286 SCRA 217 (1998)",
+                "Arellano vs. Pascual, G.R. No. 189776 (2010)"
+              ]
+            },
+            {
+              "title": "E. Free Disposable Portion (A914)",
+              "cases": []
+            }
+          ]
+        },
+        {
+          "title": "V. Disinheritance (A915-923)",
+          "subtopics": [
+            {
+              "title": "A. Requisites",
+              "cases": [
+                "Seangio vs. Seangio, G.R. Nos. 140371-72, November 27, 2006"
+              ]
+            },
+            {
+              "title": "B. Grounds for Disinheritance",
+              "cases": [
+                "Pecson vs. Mediavillo, G.R. No. 7890, September 29, 1914"
+              ]
+            },
+            {
+              "title": "C. Reconciliation and Revocation (A922-923)",
+              "cases": []
+            }
+          ]
+        },
+        {
+          "title": "VI. Legacies and Devises (A924-959)",
+          "subtopics": [
+            {
+              "title": "A-F. Legacies and Devises",
+              "cases": [
+                "Parish Priest of Roman Catholic Church of Victoria, Tarlac vs. Rigor, 89 SCRA 493"
+              ]
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "part": "PART III - LEGAL OR INTESTATE SUCCESSION (A960-1014)",
+      "topics": [
+        {
+          "title": "I. Causes of Intestacy and General Rules",
+          "subtopics": [
+            {
+              "title": "A. Degrees (A963) to F. Rules of Equal Division and Concurrence",
+              "cases": [
+                "Re: Mario V. Chanliongco, 79 SCRA 364",
+                "Heirs of Arturo E. Bandoy et al. v. Alexander E. Bandoy, G.R. No. 255258, October 19, 2022"
+              ]
+            },
+            {
+              "title": "G. Curtain Bar Rule (A992) and H. Separation of Adopted",
+              "cases": [
+                "Diaz vs. Pamuti, G.R. No. L-66574, February 21, 1990",
+                "Suntay III vs. Cojuanco-Suntay, 621 SCRA 142 (2010)",
+                "Arado vs. Alcoran, 762 SCRA 37 (2015)",
+                "Aquino vs. Aquino, G.R. No. 208912, December 7, 2021"
+              ]
+            }
+          ]
+        },
+        {
+          "title": "II. Right of Representation",
+          "subtopics": [
+            {
+              "title": "A-D. Representation in Direct and Collateral Lines",
+              "cases": [
+                "Rodriguez vs. Ravilan, 17 Phil. 63",
+                "Rosales vs. Rosales, G.R. No. 40789, February 27, 1987",
+                "Divinagracia vs. Parilla, G.R. No. 196750 (2015)",
+                "Pavia vs. Iturralde, 5 Phil. 176",
+                "Sarita vs. Candia, 23 Phil. 443"
+              ]
+            }
+          ]
+        },
+        {
+          "title": "III. Order of Intestate Succession",
+          "subtopics": [
+            {
+              "title": "A. Descending Direct Line (A978-984)",
+              "cases": [
+                "Treynes vs. Larlar, G.R. No. 232579, September 8, 2020"
+              ]
+            },
+            {
+              "title": "B. Ascending Direct Line (A985-987)",
+              "cases": []
+            },
+            {
+              "title": "C. Illegitimate Children (A988-994)",
+              "cases": [
+                "Rivera vs. Rivera, G.R. No. 14150, July 21, 2006"
+              ]
+            },
+            {
+              "title": "D. Surviving Spouse (A995-1002)",
+              "cases": []
+            },
+            {
+              "title": "E. Collateral Relatives (A1003-1010)",
+              "cases": [
+                "Government Service Insurance System vs. Custodio, 26 SCRA 658",
+                "Padura vs. Baldovino, 104 Phil. 1065",
+                "Bicomong vs. Almanza, 80 SCRA 42",
+                "Celedonia Solivio vs. Court of Appeals, G.R. No. 83484, February 12, 1990"
+              ]
+            },
+            {
+              "title": "F. The State (A1011-1014)",
+              "cases": [
+                "In re Estate of Liao Sayco, 21 Phil. 445",
+                "City of Manila vs. Arch. of Manila, 36 Phil. 815",
+                "Mun. of San Pedro vs. Colegio de San Jose, 65 Phil. 318",
+                "Re: Estate of Santillon, G.R. No. L-19281, June 30, 1965",
+                "Re: Claims for Benefits of the Heirs of Chanliongco, A.M. No. 190-RET, October 18, 1977"
+              ]
+            }
+          ]
+        },
+        {
+          "title": "IV. Reserva Troncal (A891)",
+          "subtopics": [
+            {
+              "title": "1. Concept",
+              "cases": [
+                "Mendoza vs. Delos Santos, G.R. No. 176422 (2013)",
+                "De Papa vs. Camacho, 228 Phil. 269 (1986)",
+                "Paduro vs. Baldovino, G.R. No. 11960 (1958)",
+                "Gonzales vs. CFI, G.R. No. L-34395 (1981)"
+              ]
+            },
+            {
+              "title": "2. Requisites",
+              "cases": [
+                "Chua vs. CFI, 78 SCRA 412 (1977)",
+                "Nieva vs. Alcala, G.R. No. 13386 (1920)",
+                "Edroso vs. Sablan, 25 Phil. 255",
+                "Florentino vs. Florentino, 40 Phil. 480",
+                "Padura vs. Baldovino, 104 Phil. 1065"
+              ]
+            },
+            {
+              "title": "3. Rights and Obligations of Reservistas and Reservatarios",
+              "cases": [
+                "Lunsod vs. Ortega, 46 Phil. 664",
+                "Dizon vs. Galang, 48 Phil. 601",
+                "Sieves vs. Esparcia, 1 SCRA 750"
+              ]
+            },
+            {
+              "title": "4. Extinguishment",
+              "cases": [
+                "Maghirang vs. Balcita, 48 Phil. 551",
+                "Carillo vs. De Paz, 91 Phil. 265",
+                "De los Reyes vs. Paterno, 34 Phil. 420"
+              ]
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "part": "PART IV - PROVISIONS COMMON TO TESTATE AND INTESTATE SUCCESSION",
+      "topics": [
+        {
+          "title": "I. Right of Accretion (A1015-1023)",
+          "cases": [
+            "Heirs of Antero Soliva vs. Soliva, G.R. No. 159611 (2015)",
+            "Torres and Lopez vs. Lopez, 49 Phil. 504"
+          ]
+        },
+        {
+          "title": "II. Capacity to Succeed by Will or Intestacy (A1024-1040)",
+          "subtopics": [
+            {
+              "title": "A. Requisites (A1025) and B. Incapacity to Succeed",
+              "cases": []
+            }
+          ]
+        },
+        {
+          "title": "III. Acceptance and Repudiation of Inheritance (A1041-1057)",
+          "cases": [
+            "Guy vs. CA, G.R. No. 163707, September 15, 2006"
+          ]
+        },
+        {
+          "title": "IV. Executors and Administrators (A1050-1060)",
+          "cases": [
+            "Arayata vs. Joya, 51 Phil. 634"
+          ]
+        },
+        {
+          "title": "V. Collation (A1061-1077)",
+          "cases": [
+            "Arellano vs. Pascual, 638 SCRA 826 (2010)"
+          ]
+        },
+        {
+          "title": "VI. Partition and Distribution of Estate (A1078-1105)",
+          "subtopics": [
+            {
+              "title": "A. Concept and Classification of Partition (A1078-1079)",
+              "cases": [
+                "Santiago vs. Santiago, G.R. No. 179859, August 9, 2010"
+              ]
+            },
+            {
+              "title": "B. Who May Effect Partition (A1080, 1081, 1083, ROC 78-90)",
+              "cases": [
+                "Emiliana Bautista vs. Court of Appeals, G.R. No. 79958, October 28, 1988"
+              ]
+            },
+            {
+              "title": "C. Who May Demand Partition (A1080)",
+              "cases": [
+                "JLT Agro vs. Balansag, G.R. No. 141882, March 11, 2005",
+                "Marcos vs. Heirs of Isidro Bangi, G.R. No. 141882, March 11, 2005"
+              ]
+            },
+            {
+              "title": "D. When Partition Cannot be Demanded (A1084, 494, 159)",
+              "cases": []
+            },
+            {
+              "title": "E. Effects of Partition (A1091-1096)",
+              "cases": []
+            },
+            {
+              "title": "F. Rescission and Nullity (A1097-1105)",
+              "cases": [
+                "Rodriguez vs. Ravilan, G.R. No. L-5343, September 16, 1910",
+                "Opulencia vs. CA, G.R. No. 125835, July 30, 1998",
+                "Aggabao vs. CA, G.R. No. 146006, February 23, 2004",
+                "Ining vs. Vega, G.R. No. 174727, August 12, 2013",
+                "Uy vs. Fernandez, G.R. No. 200612, April 5, 2017",
+                "Paulmitan vs. CA, G.R. No. 61584, November 25, 1992",
+                "Tabasondra vs. Spouses Constantino, G.R. No. 196403, December 7, 2016",
+                "Balus vs. Balus, G.R. No. 168970, January 15, 2010",
+                "Dela Merced vs. Dela Merced, G.R. No. 126707, February 25, 1999"
+              ]
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}
 
