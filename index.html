@@ -387,7 +387,7 @@
       </div>
     </div>
     <div class="pane-body" id="digestContainer">
-      <p class="empty-state">Select a case from the syllabus to view its digest from <code>digests/</code> or PDF from <code>PDFs/</code>.</p>
+      <p class="empty-state">Select a case from the syllabus to view its digest from <code>Digests/</code> or PDF from <code>PDFs/</code>.</p>
     </div>
   </div>
 </div>
@@ -516,13 +516,13 @@
       return;
     }
 
-    container.innerHTML = `<p class="empty-state">Loading <code>digests/${clean}.txt</code>...</p>`;
-    const text = await fetchText(`digests/${clean}.txt`);
+    container.innerHTML = `<p class="empty-state">Loading <code>Digests/${clean}.txt</code>...</p>`;
+    const text = await fetchText(`Digests/${clean}.txt`);
 
     if (text) {
       container.innerHTML = `<div id="digestText">${highlightArticles(text)}</div>`;
     } else {
-      container.innerHTML = `<p class="empty-state">No digest file found at <code>digests/${clean}.txt</code>.</p>`;
+      container.innerHTML = `<p class="empty-state">No digest file found at <code>Digests/${clean}.txt</code>.</p>`;
     }
     appendNotePanel(container, caseObj);
   }
