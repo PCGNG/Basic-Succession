@@ -8,7 +8,7 @@
     :root {
       --bg-left: #f0f6fc;
       --bg-middle: #ffffff;
-      --bg-right: #f9fbfe;
+      --bg-right: #0d1520;
       --primary: #1a4b84;
       --accent: #e89bb8;
       --accent-dark: #c96f93;
@@ -19,6 +19,19 @@
       --read-text: #137333;
       --highlight-bg: #fff3cd;
       --font-scale: 1.5;
+
+      /* Digest Card / PFR Theme */
+      --digest-bg: #0b1320;
+      --digest-border: #1e2d42;
+      --digest-text: #e6edf5;
+      --digest-topic: #f59e0b;
+      --digest-title: #f472b6;
+      --sec-facts: #f59e0b;
+      --sec-issue: #f43f5e;
+      --sec-ruling: #10b981;
+      --sec-ratio: #60a5fa;
+      --sec-fallo: #c084fc;
+      --sec-notes: #2dd4bf;
     }
 
     * { box-sizing: border-box; }
@@ -99,7 +112,7 @@
     /* Main 3-pane layout */
     .workspace {
       display: grid;
-      grid-template-columns: 30% 35% 35%;
+      grid-template-columns: 30% 32% 38%;
       flex: 1;
       overflow: hidden;
     }
@@ -114,7 +127,7 @@
     .pane:last-child { border-right: none; }
     .pane-left { background: var(--bg-left); }
     .pane-middle { background: var(--bg-middle); }
-    .pane-right { background: var(--bg-right); }
+    .pane-right { background: var(--digest-bg); color: var(--digest-text); }
 
     .pane-header {
       padding: 8px 12px;
@@ -128,6 +141,7 @@
       color: var(--primary);
       font-size: 0.92rem;
       flex-shrink: 0;
+      flex-wrap: wrap;
     }
 
     .pane-body {
@@ -141,6 +155,10 @@
     .pane-right .pane-body {
       text-align: justify;
       font-size: calc(0.95rem * var(--font-scale));
+    }
+
+    .pane-right .pane-body {
+      padding: 18px 22px;
     }
 
     /* Syllabus Tree */
@@ -175,9 +193,7 @@
       text-align: left;
     }
 
-    .topic-block {
-      border-top: 1px solid #e6eef5;
-    }
+    .topic-block { border-top: 1px solid #e6eef5; }
 
     .topic-header {
       padding: 6px 10px;
@@ -263,7 +279,6 @@
     }
     .icon-btn.starred { color: #f59e0b; }
     .icon-btn.bookmarked { color: #007bff; }
-    .icon-btn.noted { color: #c96f93; }
 
     .collapsed > .part-content,
     .collapsed > .topic-content,
@@ -271,7 +286,7 @@
       display: none;
     }
 
-    /* Digest & Overview */
+    /* Article highlighting */
     .article-highlight {
       background: var(--highlight-bg);
       font-weight: bold;
@@ -280,13 +295,84 @@
       color: #1a4b84;
     }
 
+    .pane-right .article-highlight {
+      background: rgba(245, 158, 11, 0.2);
+      color: #fbbf24;
+    }
+
+    /* PFR-style Digest Card */
+    .digest-card {
+      text-align: left;
+    }
+
+    .digest-topic-label {
+      color: var(--digest-topic);
+      font-size: 0.82rem;
+      font-weight: 800;
+      letter-spacing: 0.08em;
+      text-transform: uppercase;
+      margin-bottom: 6px;
+    }
+
+    .digest-case-title {
+      color: var(--digest-title);
+      font-family: Georgia, "Times New Roman", serif;
+      font-size: 1.55em;
+      font-weight: bold;
+      line-height: 1.25;
+      margin: 0 0 8px 0;
+    }
+
+    .digest-citation {
+      color: #94a3b8;
+      font-size: 0.78em;
+      margin-bottom: 14px;
+    }
+
+    .digest-section {
+      border-top: 1px solid var(--digest-border);
+      padding-top: 14px;
+      margin-top: 16px;
+    }
+
+    .digest-section-header {
+      font-size: 0.78em;
+      font-weight: 800;
+      letter-spacing: 0.09em;
+      text-transform: uppercase;
+      margin-bottom: 10px;
+      display: flex;
+      align-items: center;
+      gap: 8px;
+    }
+
+    .sec-facts .digest-section-header { color: var(--sec-facts); }
+    .sec-issue .digest-section-header { color: var(--sec-issue); }
+    .sec-ruling .digest-section-header { color: var(--sec-ruling); }
+    .sec-ratio .digest-section-header { color: var(--sec-ratio); }
+    .sec-fallo .digest-section-header { color: var(--sec-fallo); }
+    .sec-notes .digest-section-header { color: var(--sec-notes); }
+
+    .digest-section-body {
+      color: var(--digest-text);
+      text-align: justify;
+      line-height: 1.65;
+    }
+
+    .digest-section-body p {
+      margin: 0 0 12px 0;
+    }
+
+    /* Post-it Note Panel */
     .note-panel {
-      margin-top: 14px;
+      margin-top: 18px;
       background: #fff9db;
+      color: #1b2a41;
       border: 1px solid #f0d77b;
       border-radius: 6px;
       padding: 10px;
       text-align: left;
+      font-size: 0.9rem;
     }
 
     .note-panel textarea {
@@ -307,12 +393,17 @@
       height: calc(100% - 8px);
       border: none;
       min-height: 450px;
+      background: #ffffff;
     }
 
     .empty-state {
       color: var(--text-muted);
       font-style: italic;
       font-size: 0.95rem;
+    }
+
+    .pane-right .empty-state {
+      color: #94a3b8;
     }
 
     .meta-bar {
@@ -421,14 +512,84 @@
       .trim();
   }
 
-  function highlightArticles(text) {
-    const escaped = text
+  function escapeHtml(text) {
+    return (text || "")
       .replace(/&/g, "&amp;")
       .replace(/</g, "&lt;")
       .replace(/>/g, "&gt;");
-    return escaped
-      .replace(/\b((?:Art(?:icle)?s?\.?|A)\s*\d+(?:\s*[-–]\s*\d+)?(?:\s*,\s*\d+)*)/gi, '<span class="article-highlight">$1</span>')
-      .replace(/\n/g, "<br>");
+  }
+
+  function highlightArticles(text) {
+    return escapeHtml(text)
+      .replace(/\b((?:Art(?:icle)?s?\.?|A)\s*\d+(?:\s*[-–]\s*\d+)?(?:\s*,\s*\d+)*)/gi, '<span class="article-highlight">$1</span>');
+  }
+
+  function formatParagraphs(text) {
+    return text
+      .trim()
+      .split(/\n\s*\n/)
+      .map(p => `<p>${highlightArticles(p.trim()).replace(/\n/g, "<br>")}</p>`)
+      .join("");
+  }
+
+  function getSectionMeta(rawHeading) {
+    const h = rawHeading.toLowerCase();
+    if (h.includes("fact")) return { cls: "sec-facts", icon: "■", label: "RELEVANT FACTS" };
+    if (h.includes("issue")) return { cls: "sec-issue", icon: "?", label: "ISSUE / ISSUES" };
+    if (h.includes("held") || h.includes("ruling") || h.includes("doctrine")) return { cls: "sec-ruling", icon: "✓", label: "HELD / RULING & DOCTRINE" };
+    if (h.includes("ratio")) return { cls: "sec-ratio", icon: "⚖", label: "RATIO DECIDENDI" };
+    if (h.includes("fallo") || h.includes("dispositive")) return { cls: "sec-fallo", icon: "§", label: "FALLO / DISPOSITIVE" };
+    if (h.includes("note") || h.includes("review") || h.includes("takeaway")) return { cls: "sec-notes", icon: "✎", label: "REVIEW NOTES" };
+    return { cls: "sec-facts", icon: "■", label: rawHeading.toUpperCase() };
+  }
+
+  function renderDigestHtml(rawText, caseObj) {
+    const lines = rawText.replace(/\r\n/g, "\n").split("\n");
+
+    const sectionRegex = /^(?:#+\s*)?(?:\*\*)?(?:relevant\s+facts|facts|issue\s*\/?\s*issues?|held\s*\/?\s*ruling(?:\s*&\s*doctrine)?|ruling(?:\s*&\s*doctrine)?|held|doctrine|ratio(?:\s+decidendi)?|fallo(?:\s*\/?\s*dispositive)?|dispositive(?:\s+portion)?|review\s+notes?|notes?)(?:\*\*)?\s*[:\-]?\s*(.*)$/i;
+
+    const headerLines = [];
+    const sections = [];
+    let current = null;
+
+    for (const line of lines) {
+      const trimmed = line.trim();
+      const match = trimmed.match(sectionRegex);
+      if (match && trimmed.length < 70) {
+        if (current) sections.push(current);
+        const headingText = trimmed.replace(/[:\-]+$/, "").replace(/^[#*\s]+|[#*\s]+$/g, "");
+        current = { heading: headingText, body: match[1] ? [match[1]] : [] };
+      } else if (current) {
+        current.body.push(line);
+      } else if (trimmed) {
+        headerLines.push(trimmed);
+      }
+    }
+    if (current) sections.push(current);
+
+    let html = `<div class="digest-card" id="digestText">`;
+    html += `<div class="digest-topic-label">${escapeHtml(caseObj.topicTitle || "Basic Succession")}</div>`;
+    html += `<h2 class="digest-case-title">${escapeHtml(headerLines[0] || caseObj.title)}</h2>`;
+    if (headerLines.length > 1) {
+      html += `<div class="digest-citation">${escapeHtml(headerLines.slice(1).join(" · "))}</div>`;
+    }
+
+    if (sections.length === 0) {
+      html += `<div class="digest-section sec-facts"><div class="digest-section-body">${formatParagraphs(rawText)}</div></div>`;
+    } else {
+      sections.forEach(sec => {
+        const meta = getSectionMeta(sec.heading);
+        html += `
+          <div class="digest-section ${meta.cls}">
+            <div class="digest-section-header"><span>${meta.icon}</span><span>${meta.label}</span></div>
+            <div class="digest-section-body">${formatParagraphs(sec.body.join("\n"))}</div>
+          </div>
+        `;
+      });
+    }
+
+    html += `</div>`;
+    return html;
   }
 
   function updateProgress() {
@@ -469,7 +630,7 @@
     const text = await fetchText(`Overviews/${clean}.txt`);
 
     if (text) {
-      container.innerHTML = `<div>${highlightArticles(text)}</div>`;
+      container.innerHTML = `<div>${formatParagraphs(text)}</div>`;
     } else {
       container.innerHTML = `<p class="empty-state">No overview file found at <code>Overviews/${clean}.txt</code>.</p>`;
     }
@@ -482,8 +643,8 @@
     panel.id = "notePanel";
     panel.style.display = "none";
     panel.innerHTML = `
-      <strong>📌 Case Notes — ${caseObj.title}</strong>
-      <textarea id="noteTextarea" placeholder="Type your notes for this case digest...">${noteVal}</textarea>
+      <strong>📌 Case Notes — ${escapeHtml(caseObj.title)}</strong>
+      <textarea id="noteTextarea" placeholder="Type your notes for this case digest...">${escapeHtml(noteVal)}</textarea>
     `;
     container.appendChild(panel);
 
@@ -520,7 +681,7 @@
     const text = await fetchText(`Digests/${clean}.txt`);
 
     if (text) {
-      container.innerHTML = `<div id="digestText">${highlightArticles(text)}</div>`;
+      container.innerHTML = renderDigestHtml(text, caseObj);
     } else {
       container.innerHTML = `<p class="empty-state">No digest file found at <code>Digests/${clean}.txt</code>.</p>`;
     }
@@ -582,7 +743,6 @@
 
         let topicMatches = 0;
 
-        // Direct cases under topic
         if (topic.cases && topic.cases.length) {
           const ul = document.createElement("ul");
           ul.className = "case-list";
@@ -596,7 +756,6 @@
           if (ul.children.length) topicContent.appendChild(ul);
         }
 
-        // Subtopics
         (topic.subtopics || []).forEach(sub => {
           const subDiv = document.createElement("div");
           subDiv.className = "subtopic-block";
@@ -757,11 +916,10 @@
   };
 
   document.getElementById("copyRatioBtn").onclick = () => {
-    const digestEl = document.getElementById("digestText");
-    if (!digestEl) return;
-    const text = digestEl.innerText;
-    const match = text.match(/Ratio(?:\s+Decidendi)?\s*[:\-]\s*([\s\S]*?)(?:\n(?:Fallo|Dispositive|Ruling)\b|$)/i);
-    const toCopy = match ? match[1].trim() : text;
+    const ratioEl = document.querySelector(".sec-ratio .digest-section-body");
+    const fallbackEl = document.getElementById("digestText");
+    const toCopy = ratioEl ? ratioEl.innerText.trim() : (fallbackEl ? fallbackEl.innerText.trim() : "");
+    if (!toCopy) return;
     navigator.clipboard.writeText(toCopy).then(() => {
       const btn = document.getElementById("copyRatioBtn");
       const old = btn.textContent;
