@@ -8,7 +8,7 @@
     :root {
       --bg-left: #f0f6fc;
       --bg-middle: #ffffff;
-      --bg-right: #0d1520;
+      --bg-right: #f9fbfe;
       --primary: #1a4b84;
       --accent: #e89bb8;
       --accent-dark: #c96f93;
@@ -17,21 +17,20 @@
       --border: #cbd8e6;
       --read-bg: #e6f4ea;
       --read-text: #137333;
-      --highlight-bg: #fff3cd;
       --font-scale: 1.5;
 
-      /* Digest Card / PFR Theme */
-      --digest-bg: #0b1320;
-      --digest-border: #1e2d42;
-      --digest-text: #e6edf5;
-      --digest-topic: #f59e0b;
-      --digest-title: #f472b6;
-      --sec-facts: #f59e0b;
-      --sec-issue: #f43f5e;
-      --sec-ruling: #10b981;
-      --sec-ratio: #60a5fa;
-      --sec-fallo: #c084fc;
-      --sec-notes: #2dd4bf;
+      /* Digest Section Colors (Light Theme) */
+      --digest-bg: #f9fbfe;
+      --digest-border: #cbd8e6;
+      --digest-text: #1b2a41;
+      --digest-topic: #1a4b84;
+      --digest-title: #c96f93;
+      --sec-facts: #b45309;
+      --sec-issue: #c96f93;
+      --sec-ruling: #047857;
+      --sec-ratio: #1a4b84;
+      --sec-fallo: #6d28d9;
+      --sec-notes: #0f766e;
     }
 
     * { box-sizing: border-box; }
@@ -112,7 +111,7 @@
     /* Main 3-pane layout */
     .workspace {
       display: grid;
-      grid-template-columns: 30% 32% 38%;
+      grid-template-columns: 30% 35% 35%;
       flex: 1;
       overflow: hidden;
     }
@@ -127,7 +126,7 @@
     .pane:last-child { border-right: none; }
     .pane-left { background: var(--bg-left); }
     .pane-middle { background: var(--bg-middle); }
-    .pane-right { background: var(--digest-bg); color: var(--digest-text); }
+    .pane-right { background: var(--bg-right); color: var(--text-main); }
 
     .pane-header {
       padding: 8px 12px;
@@ -155,10 +154,6 @@
     .pane-right .pane-body {
       text-align: justify;
       font-size: calc(0.95rem * var(--font-scale));
-    }
-
-    .pane-right .pane-body {
-      padding: 18px 22px;
     }
 
     /* Syllabus Tree */
@@ -286,21 +281,7 @@
       display: none;
     }
 
-    /* Article highlighting */
-    .article-highlight {
-      background: var(--highlight-bg);
-      font-weight: bold;
-      padding: 0 3px;
-      border-radius: 3px;
-      color: #1a4b84;
-    }
-
-    .pane-right .article-highlight {
-      background: rgba(245, 158, 11, 0.2);
-      color: #fbbf24;
-    }
-
-    /* PFR-style Digest Card */
+    /* Digest Card (Light Theme matching previous colors) */
     .digest-card {
       text-align: left;
     }
@@ -316,31 +297,30 @@
 
     .digest-case-title {
       color: var(--digest-title);
-      font-family: Georgia, "Times New Roman", serif;
-      font-size: 1.55em;
+      font-size: 1.35em;
       font-weight: bold;
       line-height: 1.25;
       margin: 0 0 8px 0;
     }
 
     .digest-citation {
-      color: #94a3b8;
+      color: var(--text-muted);
       font-size: 0.78em;
       margin-bottom: 14px;
     }
 
     .digest-section {
       border-top: 1px solid var(--digest-border);
-      padding-top: 14px;
-      margin-top: 16px;
+      padding-top: 12px;
+      margin-top: 14px;
     }
 
     .digest-section-header {
-      font-size: 0.78em;
+      font-size: 0.82em;
       font-weight: 800;
-      letter-spacing: 0.09em;
+      letter-spacing: 0.08em;
       text-transform: uppercase;
-      margin-bottom: 10px;
+      margin-bottom: 8px;
       display: flex;
       align-items: center;
       gap: 8px;
@@ -365,7 +345,7 @@
 
     /* Post-it Note Panel */
     .note-panel {
-      margin-top: 18px;
+      margin-top: 16px;
       background: #fff9db;
       color: #1b2a41;
       border: 1px solid #f0d77b;
@@ -400,10 +380,6 @@
       color: var(--text-muted);
       font-style: italic;
       font-size: 0.95rem;
-    }
-
-    .pane-right .empty-state {
-      color: #94a3b8;
     }
 
     .meta-bar {
@@ -519,16 +495,11 @@
       .replace(/>/g, "&gt;");
   }
 
-  function highlightArticles(text) {
-    return escapeHtml(text)
-      .replace(/\b((?:Art(?:icle)?s?\.?|A)\s*\d+(?:\s*[-–]\s*\d+)?(?:\s*,\s*\d+)*)/gi, '<span class="article-highlight">$1</span>');
-  }
-
   function formatParagraphs(text) {
     return text
       .trim()
       .split(/\n\s*\n/)
-      .map(p => `<p>${highlightArticles(p.trim()).replace(/\n/g, "<br>")}</p>`)
+      .map(p => `<p>${escapeHtml(p.trim()).replace(/\n/g, "<br>")}</p>`)
       .join("");
   }
 
