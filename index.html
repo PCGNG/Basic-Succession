@@ -347,13 +347,15 @@
       margin: 0 0 10px 0;
     }
 
-    /* Markdown Tables */
-    .md-table-wrap {
+    /* Tables (Markdown, TSV, and Pasted Rich HTML) */
+    .md-table-wrap,
+    .rich-digest table {
       overflow-x: auto;
       margin: 10px 0;
     }
 
-    table.md-table {
+    table.md-table,
+    .rich-digest table {
       width: 100%;
       border-collapse: collapse;
       font-size: 0.82rem;
@@ -362,17 +364,50 @@
     }
 
     table.md-table th,
-    table.md-table td {
+    table.md-table td,
+    .rich-digest th,
+    .rich-digest td {
       border: 1px solid var(--border);
       padding: 7px 9px;
       vertical-align: top;
       line-height: 1.45;
     }
 
-    table.md-table th {
+    table.md-table th,
+    .rich-digest th {
       background: #e3edf7;
       color: var(--primary);
       font-weight: bold;
+    }
+
+    /* Rich Paste Box */
+    .rich-paste-panel {
+      margin-bottom: 12px;
+      background: #eef4fb;
+      border: 1px solid var(--border);
+      border-radius: 6px;
+      padding: 10px;
+      text-align: left;
+      font-size: 0.84rem;
+    }
+
+    .rich-editor {
+      min-height: 120px;
+      max-height: 260px;
+      overflow-y: auto;
+      background: #ffffff;
+      border: 1px solid var(--border);
+      border-radius: 4px;
+      padding: 8px;
+      margin: 6px 0;
+      font-size: 0.84rem;
+      outline: none;
+    }
+
+    .rich-editor:empty:before {
+      content: attr(data-placeholder);
+      color: var(--text-muted);
+      font-style: italic;
     }
 
     /* Post-it Note Panel */
@@ -478,6 +513,7 @@
     <div class="pane-header">
       <span id="digestTitle">Case Digest</span>
       <div class="meta-bar">
+        <button id="pasteRichBtn" title="Paste formatted digest (keeps bold, italics & tables)">📋 Paste</button>
         <button id="casePdfToggleBtn" title="Toggle PDF for this case">📄 PDF</button>
         <button id="pinNoteBtn" title="Toggle Case Digest Note">📌 Note</button>
         <button id="markReadBtn" title="Mark case as read">Mark as Read</button>
@@ -507,6 +543,7 @@
   state.starred = state.starred || {};
   state.bookmarked = state.bookmarked || {};
   state.notes = state.notes || {};
+  state.richDigests = state.richDigests || {};
 
   function saveState() {
     localStorage.setItem(STORAGE_KEY, JSON.stringify(state));
@@ -536,11 +573,7 @@
       .replace(/_(.+?)_/g, "<em>$1</em>");
   }
 
-  function renderMarkdownTable(lines) {
-    const rows = lines
-      .map(l => l.trim().replace(/^\|/, "").replace(/\|$/, "").split("|").map(c => c.trim()))
-      .filter(r => r.length > 0 && !r.every(c => /^:?-{2,}:?$/.test(c)));
-
+  function renderTableFromRows(rows) {
     if (rows.length === 0) return "";
     const [head, ...body] = rows;
 
@@ -560,15 +593,24 @@
     return html;
   }
 
+  function renderDelimitedTable(lines, delimiter) {
+    const rows = lines
+      .map(l => l.trim().replace(/^\|/, "").replace(/\|$/, "").split(delimiter).map(c => c.trim()))
+      .filter(r => r.length > 0 && !r.every(c => /^:?-{2,}:?$/.test(c)));
+    return renderTableFromRows(rows);
+  }
+
   function formatParagraphs(text) {
     const blocks = text.trim().split(/\n\s*\n/);
     return blocks
       .map(block => {
         const lines = block.trim().split("\n");
-        const isTable = lines.length >= 2 && lines.every(l => l.trim().includes("|"));
-        if (isTable) {
-          return renderMarkdownTable(lines);
-        }
+        const isPipeTable = lines.length >= 2 && lines.every(l => l.trim().includes("|"));
+        if (isPipeTable) return renderDelimitedTable(lines, "|");
+
+        const isTabTable = lines.length >= 2 && lines.every(l => l.includes("\t"));
+        if (isTabTable) return renderDelimitedTable(lines, "\t");
+
         return `<p>${parseInlineMarkdown(block.trim()).replace(/\n/g, "<br>")}</p>`;
       })
       .join("");
@@ -678,6 +720,36 @@
     }
   }
 
+  function appendRichPastePanel(container, caseObj) {
+    const panel = document.createElement("div");
+    panel.className = "rich-paste-panel";
+    panel.id = "richPastePanel";
+    panel.style.display = "none";
+    panel.innerHTML = `
+      <strong>Paste Formatted Digest (preserves bold, italics & tables)</strong>
+      <div id="richEditor" class="rich-editor" contenteditable="true" data-placeholder="Paste directly from Claude, Word, or Google Docs here..."></div>
+      <div style="display:flex;gap:6px;flex-wrap:wrap;">
+        <button id="saveRichBtn">Save Formatted Digest</button>
+        <button id="clearRichBtn">Revert to Digests/ .txt</button>
+      </div>
+    `;
+    container.prepend(panel);
+
+    document.getElementById("saveRichBtn").onclick = () => {
+      const htmlContent = document.getElementById("richEditor").innerHTML.trim();
+      if (!htmlContent) return;
+      state.richDigests[caseObj.id] = htmlContent;
+      saveState();
+      loadCaseDigest(caseObj);
+    };
+
+    document.getElementById("clearRichBtn").onclick = () => {
+      delete state.richDigests[caseObj.id];
+      saveState();
+      loadCaseDigest(caseObj);
+    };
+  }
+
   function appendNotePanel(container, caseObj) {
     const noteVal = state.notes[caseObj.id] || "";
     const panel = document.createElement("div");
@@ -715,6 +787,23 @@
     if (casePdfMode) {
       const pdfPath = `PDFs/${clean}.pdf`;
       container.innerHTML = `<iframe class="pdf-viewer" src="${encodeURI(pdfPath)}"></iframe>`;
+      appendRichPastePanel(container, caseObj);
+      appendNotePanel(container, caseObj);
+      return;
+    }
+
+    // If user pasted a rich formatted digest, render it directly with bold, italics & tables preserved
+    if (state.richDigests[caseObj.id]) {
+      container.innerHTML = `
+        <div class="digest-card rich-digest" id="digestText">
+          <div class="digest-topic-label">${escapeHtml(caseObj.topicTitle || "Basic Succession")}</div>
+          <h2 class="digest-case-title">${escapeHtml(caseObj.title)}</h2>
+          <div class="digest-section sec-facts">
+            <div class="digest-section-body">${state.richDigests[caseObj.id]}</div>
+          </div>
+        </div>
+      `;
+      appendRichPastePanel(container, caseObj);
       appendNotePanel(container, caseObj);
       return;
     }
@@ -727,6 +816,7 @@
     } else {
       container.innerHTML = `<p class="empty-state">No digest file found at <code>Digests/${clean}.txt</code>.</p>`;
     }
+    appendRichPastePanel(container, caseObj);
     appendNotePanel(container, caseObj);
   }
 
@@ -922,6 +1012,12 @@
     casePdfMode = !casePdfMode;
     e.target.classList.toggle("active", casePdfMode);
     if (currentCase) loadCaseDigest(currentCase);
+  };
+
+  document.getElementById("pasteRichBtn").onclick = () => {
+    const panel = document.getElementById("richPastePanel");
+    if (!panel) return;
+    panel.style.display = panel.style.display === "none" ? "block" : "none";
   };
 
   document.getElementById("fontUpBtn").onclick = () => {
