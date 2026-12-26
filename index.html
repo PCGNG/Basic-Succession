@@ -499,11 +499,20 @@
       .replace(/>/g, "&gt;");
   }
 
+  function parseInlineMarkdown(text) {
+    return escapeHtml(text)
+      .replace(/\*\*\*(.+?)\*\*\*/g, "<strong><em>$1</em></strong>")
+      .replace(/\*\*(.+?)\*\*/g, "<strong>$1</strong>")
+      .replace(/__(.+?)__/g, "<strong>$1</strong>")
+      .replace(/\*(.+?)\*/g, "<em>$1</em>")
+      .replace(/_(.+?)_/g, "<em>$1</em>");
+  }
+
   function formatParagraphs(text) {
     return text
       .trim()
       .split(/\n\s*\n/)
-      .map(p => `<p>${escapeHtml(p.trim()).replace(/\n/g, "<br>")}</p>`)
+      .map(p => `<p>${parseInlineMarkdown(p.trim()).replace(/\n/g, "<br>")}</p>`)
       .join("");
   }
 
@@ -544,9 +553,9 @@
 
     let html = `<div class="digest-card" id="digestText">`;
     html += `<div class="digest-topic-label">${escapeHtml(caseObj.topicTitle || "Basic Succession")}</div>`;
-    html += `<h2 class="digest-case-title">${escapeHtml(headerLines[0] || caseObj.title)}</h2>`;
+    html += `<h2 class="digest-case-title">${parseInlineMarkdown(headerLines[0] || caseObj.title)}</h2>`;
     if (headerLines.length > 1) {
-      html += `<div class="digest-citation">${escapeHtml(headerLines.slice(1).join(" · "))}</div>`;
+      html += `<div class="digest-citation">${parseInlineMarkdown(headerLines.slice(1).join(" · "))}</div>`;
     }
 
     if (sections.length === 0) {
