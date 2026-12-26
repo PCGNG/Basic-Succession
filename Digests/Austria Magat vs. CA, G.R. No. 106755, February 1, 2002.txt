@@ -1,0 +1,95 @@
+I’ll pull the full Austria-Magat decision so the quotations are accurate, then give you the digest here in the chat.
+
+# Austria-Magat v. CA
+
+G.R. No. 106755, February 1, 2002 · SC Second Division · De Leon, Jr., J.
+
+**Subject:** Basic Succession: Introduction and General Principles
+
+## Facts
+
+Basilisa executed a notarized “Kasulatan sa Kaloobpala (Donation)” over her house and lot in favor of her children Rosario, Consolacion, Apolinaria and Florentino. She stated that she was giving the property fully and irrevocably, but that the donation would take effect only upon her death. Her funeral and niche expenses were to be deducted from the property’s value, and the remainder divided equally among the four. The children signed their acceptance.
+
+In an attached notarized document, they agreed that the title would remain in Basilisa’s possession during her lifetime, and that the property could not be mortgaged or sold while she was alive.
+
+Basilisa later sold the same house and lot to Apolinaria, who obtained a new title. Florentino and the heirs of Rosario and Consolacion sued to annul the title and recover the property. Apolinaria maintained that the donation was mortis causa and that Basilisa could still sell the property.
+
+## Issue
+
+Is the deed a donation mortis causa, governed by the law on succession and leaving Basilisa free to sell the property, or a donation inter vivos that had already transferred naked ownership to her children during her lifetime?
+
+## Ruling
+
+It is a **donation inter vivos**. The following are quoted verbatim from the decision.
+
+**On the controlling test**
+
+> It has been held that whether the donation is inter vivos or mortis causa depends on whether the donor intended to transfer ownership over the properties upon the execution of the deed.
+
+**On the characteristics of a donation mortis causa (quoting Bonsato v. CA)**
+
+> (1) It conveys no title or ownership to the transferee before the death of the transferor; or, what amounts to the same thing, that the transferor should retain the ownership (full or naked) and control of the property while alive;
+>
+> (2) That before his death, the transfer should be revocable by the transferor at will, ad nutum; but revocability may be provided for indirectly by means of a reserved power in the donor to dispose of the properties conveyed;
+>
+> (3) That the transfer should be void if the transferor should survive the transferee.
+
+**On irrevocability**
+
+> Significant to the resolution of this issue is the irrevocable character of the donation in the case at bar. In Cuevas v. Cuevas, we ruled that when the deed of donation provides that the donor will not dispose or take away the property donated (thus making the donation irrevocable), he in effect is making a donation inter vivos. He parts away with his naked title but maintains beneficial ownership while he lives. It remains to be a donation inter vivos despite an express provision that the donor continues to be in possession and enjoyment of the donated property while he is alive.
+
+**On the prohibition to sell**
+
+> The prohibition on the donor to alienate the said property during her lifetime is proof that naked ownership over the property has been transferred to the donees. It also supports the irrevocable nature of the donation considering that the donor has already divested herself of the right to dispose of the donated property.
+
+**On acceptance**
+
+> Another indication in the deed of donation that the donation is inter vivos is the acceptance clause therein of the donees. We have ruled that an acceptance clause is a mark that the donation is inter vivos. Acceptance is a requirement for donations inter vivos. On the other hand, donations mortis causa, being in the form of a will, are not required to be accepted by the donees during the donor’s lifetime.
+
+## Legal basis
+
+The SC decided the nature of the donation mainly through **prior rulings**:
+
+- **Bonsato v. CA:** characteristics of a donation mortis causa. The quoted passage from it also cites **Art. 828 of the Civil Code** on the revocability of wills.
+- **Cuevas v. Cuevas:** an irrevocable donation is inter vivos even if the donor keeps possession and enjoyment.
+- **Gestopa v. CA:** a prohibition to alienate does not necessarily defeat the inter vivos character.
+- **Alejandro v. Geraldez:** an acceptance clause is a mark of a donation inter vivos.
+
+On the separate matter of revocation, the Court applied **Art. 764 of the Civil Code** and held that the sale was not a valid revocation.
+
+## Ratio decidendi
+
+> Construing together the provisions of the deed of donation, we find and so hold that in the case at bar the donation is inter vivos. The express irrevocability of the same (“hindi na mababawi”) is the distinctive standard that identifies that document as a donation inter vivos. The other provisions therein which seemingly make the donation mortis causa do not go against the irrevocable character of the subject donation.
+
+> Thus, we arrive at no other conclusion in that the petitioner’s cited provisions are only necessary assurances that during the donor’s lifetime, the latter would still enjoy the right of possession over the property; but, his naked title of ownership has been passed on to the donees; and that upon the donor’s death, the donees would get all the rights of ownership over the same including the right to use and possess the same.
+
+## Fallo
+
+> WHEREFORE, the appealed Decision dated June 30, 1989 of the Court of Appeals is hereby AFFIRMED. No pronouncement as to costs.
+
+The affirmed CA decision voided the sale and Apolinaria’s title, and declared the parties co-owners under the deed of donation.
+
+## Review notes: definition and concept of succession
+
+*These notes are a study aid, not part of the ruling. The decision does not define succession.*
+
+**Definition (Art. 774, Civil Code).** “Succession is a mode of acquisition by virtue of which the property, rights and obligations to the extent of the value of the inheritance, of a person are transmitted through his death to another or others either by his will or by operation of law.”
+
+**Elements of the concept**
+
+- It is a **mode of acquisition**.
+- It covers the **inheritance**: property, rights and obligations not extinguished by death (Art. 776).
+- It operates through **death**, and successional rights are transmitted from that moment (Art. 777).
+- It takes place by **will**, by **operation of law**, or both (Arts. 778 and 780).
+
+**Application to the case**
+
+The children’s rights came from a donation perfected during Basilisa’s lifetime, not from succession. Her death would only complete their enjoyment of the property, including use and possession. Had the donation been mortis causa, it would have been governed by the rules on succession (Art. 728) and would have needed the formalities of a will.
+
+**Bar takeaway.** “Effective upon my death” does not by itself make a donation mortis causa. Read the whole deed. Express irrevocability, a ban on the donor selling the property and acceptance by the donees point to a donation inter vivos.
+
+**Sample answer to “What is succession, and did the children acquire the property by succession?”** Succession is a mode of acquisition by which a person’s property, rights and obligations, to the extent of the value of the inheritance, are transmitted through death by will or by operation of law (Art. 774). The children did not acquire naked ownership by succession. They acquired it by donation inter vivos, which Basilisa made irrevocable and they accepted during her lifetime.
+
+*The case also resolved revocation and prescription, which I mostly left out as outside your topic.*
+
+**Source:** [Full decision, SC E-Library](https://elibrary.judiciary.gov.ph/thebookshelf/showdocs/1/50125)
