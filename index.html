@@ -521,7 +521,7 @@
   function renderDigestHtml(rawText, caseObj) {
     const lines = rawText.replace(/\r\n/g, "\n").split("\n");
 
-    const sectionRegex = /^(?:#+\s*)?(?:\*\*)?(?:relevant\s+facts|facts|issue\s*\/?\s*issues?|held\s*\/?\s*ruling(?:\s*&\s*doctrine)?|ruling(?:\s*&\s*doctrine)?|held|doctrine|ratio(?:\s+decidendi)?|fallo(?:\s*\/?\s*dispositive)?|dispositive(?:\s+portion)?|review\s+notes?|notes?)(?:\*\*)?\s*[:\-]?\s*(.*)$/i;
+    const sectionRegex = /^(?:#+\s*)?(?:\*\*)?(?:relevant\s+facts|facts|issue(?:\s*\/\s*issues?)?|issues|held\s*\/?\s*ruling(?:\s*&\s*doctrine)?|ruling(?:\s*&\s*doctrine)?|held|doctrine|ratio(?:\s+decidendi)?|fallo(?:\s*\/?\s*dispositive)?|dispositive(?:\s+portion)?|review\s+notes?|notes?)(?:\*\*)?\s*[:\-]?\s*(.*)$/i;
 
     const headerLines = [];
     const sections = [];
