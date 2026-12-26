@@ -347,6 +347,34 @@
       margin: 0 0 10px 0;
     }
 
+    /* Markdown Tables */
+    .md-table-wrap {
+      overflow-x: auto;
+      margin: 10px 0;
+    }
+
+    table.md-table {
+      width: 100%;
+      border-collapse: collapse;
+      font-size: 0.82rem;
+      text-align: left;
+      background: #ffffff;
+    }
+
+    table.md-table th,
+    table.md-table td {
+      border: 1px solid var(--border);
+      padding: 7px 9px;
+      vertical-align: top;
+      line-height: 1.45;
+    }
+
+    table.md-table th {
+      background: #e3edf7;
+      color: var(--primary);
+      font-weight: bold;
+    }
+
     /* Post-it Note Panel */
     .note-panel {
       margin-top: 16px;
@@ -508,11 +536,41 @@
       .replace(/_(.+?)_/g, "<em>$1</em>");
   }
 
+  function renderMarkdownTable(lines) {
+    const rows = lines
+      .map(l => l.trim().replace(/^\|/, "").replace(/\|$/, "").split("|").map(c => c.trim()))
+      .filter(r => r.length > 0 && !r.every(c => /^:?-{2,}:?$/.test(c)));
+
+    if (rows.length === 0) return "";
+    const [head, ...body] = rows;
+
+    let html = `<div class="md-table-wrap"><table class="md-table"><thead><tr>`;
+    head.forEach(cell => {
+      html += `<th>${parseInlineMarkdown(cell)}</th>`;
+    });
+    html += `</tr></thead><tbody>`;
+    body.forEach(row => {
+      html += `<tr>`;
+      head.forEach((_, idx) => {
+        html += `<td>${parseInlineMarkdown(row[idx] || "")}</td>`;
+      });
+      html += `</tr>`;
+    });
+    html += `</tbody></table></div>`;
+    return html;
+  }
+
   function formatParagraphs(text) {
-    return text
-      .trim()
-      .split(/\n\s*\n/)
-      .map(p => `<p>${parseInlineMarkdown(p.trim()).replace(/\n/g, "<br>")}</p>`)
+    const blocks = text.trim().split(/\n\s*\n/);
+    return blocks
+      .map(block => {
+        const lines = block.trim().split("\n");
+        const isTable = lines.length >= 2 && lines.every(l => l.trim().includes("|"));
+        if (isTable) {
+          return renderMarkdownTable(lines);
+        }
+        return `<p>${parseInlineMarkdown(block.trim()).replace(/\n/g, "<br>")}</p>`;
+      })
       .join("");
   }
 
