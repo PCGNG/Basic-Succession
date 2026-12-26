@@ -304,7 +304,7 @@
 
     iframe.pdf-viewer {
       width: 100%;
-      height: 100%;
+      height: calc(100% - 8px);
       border: none;
       min-height: 450px;
     }
@@ -345,7 +345,7 @@
     <span class="progress-pill" id="progressPill">0 / 0 Read</span>
     <button id="expandAllBtn" title="Expand All">Expand All</button>
     <button id="collapseAllBtn" title="Collapse All">Collapse All</button>
-    <button id="pdfToggleBtn" title="Toggle PDFs view">PDFs</button>
+    <button id="pdfToggleBtn" title="Toggle Topic PDFs in middle pane">PDFs</button>
     <button id="fontDownBtn" title="Decrease font size">A-</button>
     <button id="fontUpBtn" title="Increase font size">A+</button>
   </div>
@@ -374,11 +374,12 @@
     </div>
   </div>
 
-  <!-- RIGHT PANE: CASE DIGEST -->
+  <!-- RIGHT PANE: CASE DIGEST / CASE PDF -->
   <div class="pane pane-right">
     <div class="pane-header">
       <span id="digestTitle">Case Digest</span>
       <div class="meta-bar">
+        <button id="casePdfToggleBtn" title="Toggle PDF for this case">📄 PDF</button>
         <button id="pinNoteBtn" title="Toggle Case Digest Note">📌 Note</button>
         <button id="markReadBtn" title="Mark case as read">Mark as Read</button>
         <button id="copyRatioBtn" title="Copy Ratio Decidendi">Copy Ratio</button>
@@ -386,7 +387,7 @@
       </div>
     </div>
     <div class="pane-body" id="digestContainer">
-      <p class="empty-state">Select a case from the syllabus to view its digest from <code>digests/</code>.</p>
+      <p class="empty-state">Select a case from the syllabus to view its digest from <code>digests/</code> or PDF from <code>PDFs/</code>.</p>
     </div>
   </div>
 </div>
@@ -399,6 +400,7 @@
   let currentCase = null;
   let currentTopicTitle = "";
   let pdfMode = false;
+  let casePdfMode = false;
   let fontScale = 1.5;
 
   let state = JSON.parse(localStorage.getItem(STORAGE_KEY) || "{}");
@@ -473,37 +475,17 @@
     }
   }
 
-  async function loadCaseDigest(caseObj) {
-    currentCase = caseObj;
-    const titleEl = document.getElementById("digestTitle");
-    const container = document.getElementById("digestContainer");
-    const clean = sanitizeFilename(caseObj.title);
-
-    titleEl.textContent = caseObj.title;
-    updateReadButton();
-
-    document.querySelectorAll(".case-item").forEach(el => {
-      el.classList.toggle("active", el.dataset.id === caseObj.id);
-    });
-
-    container.innerHTML = `<p class="empty-state">Loading <code>digests/${clean}.txt</code>...</p>`;
-    const text = await fetchText(`digests/${clean}.txt`);
-
-    let html = "";
-    if (text) {
-      html = `<div id="digestText">${highlightArticles(text)}</div>`;
-    } else {
-      html = `<p class="empty-state">No digest file found at <code>digests/${clean}.txt</code>.</p>`;
-    }
-
+  function appendNotePanel(container, caseObj) {
     const noteVal = state.notes[caseObj.id] || "";
-    html += `
-      <div class="note-panel" id="notePanel" style="display:none;">
-        <strong>📌 Case Notes — ${caseObj.title}</strong>
-        <textarea id="noteTextarea" placeholder="Type your notes for this case digest...">${noteVal}</textarea>
-      </div>
+    const panel = document.createElement("div");
+    panel.className = "note-panel";
+    panel.id = "notePanel";
+    panel.style.display = "none";
+    panel.innerHTML = `
+      <strong>📌 Case Notes — ${caseObj.title}</strong>
+      <textarea id="noteTextarea" placeholder="Type your notes for this case digest...">${noteVal}</textarea>
     `;
-    container.innerHTML = html;
+    container.appendChild(panel);
 
     const textarea = document.getElementById("noteTextarea");
     if (textarea) {
@@ -512,6 +494,37 @@
         saveState();
       });
     }
+  }
+
+  async function loadCaseDigest(caseObj) {
+    currentCase = caseObj;
+    const titleEl = document.getElementById("digestTitle");
+    const container = document.getElementById("digestContainer");
+    const clean = sanitizeFilename(caseObj.title);
+
+    titleEl.textContent = casePdfMode ? `PDF: ${caseObj.title}` : caseObj.title;
+    updateReadButton();
+
+    document.querySelectorAll(".case-item").forEach(el => {
+      el.classList.toggle("active", el.dataset.id === caseObj.id);
+    });
+
+    if (casePdfMode) {
+      const pdfPath = `PDFs/${clean}.pdf`;
+      container.innerHTML = `<iframe class="pdf-viewer" src="${encodeURI(pdfPath)}"></iframe>`;
+      appendNotePanel(container, caseObj);
+      return;
+    }
+
+    container.innerHTML = `<p class="empty-state">Loading <code>digests/${clean}.txt</code>...</p>`;
+    const text = await fetchText(`digests/${clean}.txt`);
+
+    if (text) {
+      container.innerHTML = `<div id="digestText">${highlightArticles(text)}</div>`;
+    } else {
+      container.innerHTML = `<p class="empty-state">No digest file found at <code>digests/${clean}.txt</code>.</p>`;
+    }
+    appendNotePanel(container, caseObj);
   }
 
   function updateReadButton() {
@@ -702,6 +715,12 @@
     pdfMode = !pdfMode;
     e.target.classList.toggle("active", pdfMode);
     if (currentTopicTitle) loadOverview(currentTopicTitle);
+  };
+
+  document.getElementById("casePdfToggleBtn").onclick = (e) => {
+    casePdfMode = !casePdfMode;
+    e.target.classList.toggle("active", casePdfMode);
+    if (currentCase) loadCaseDigest(currentCase);
   };
 
   document.getElementById("fontUpBtn").onclick = () => {
