@@ -13,9 +13,9 @@ On the caption
 That the document in question in this case was captioned “Donation Mortis Causa” is not controlling. This Court has held that, if a donation by its terms is inter vivos, this character is not altered by the fact that the donor styles it mortis causa.
 On the characteristics of a donation mortis causa
 In Austria-Magat v. Court of Appeals, the Court held that “irrevocability” is a quality absolutely incompatible with the idea of conveyances mortis causa, where “revocability” is precisely the essence of the act. A donation mortis causa has the following characteristics:
-It conveys no title or ownership to the transferee before the death of the transferor; or, what amounts to the same thing, that the transferor should retain the ownership (full or naked) and control of the property while alive;
-That before his death, the transfer should be revocable by the transferor at will, ad nutum; but revocability may be provided for indirectly by means of a reserved power in the donor to dispose of the properties conveyed; and
-That the transfer should be void if the transferor should survive the transferee.
+1.  It conveys no title or ownership to the transferee before the death of the transferor; or, what amounts to the same thing, that the transferor should retain the ownership (full or naked) and control of the property while alive;
+2.  That before his death, the transfer should be revocable by the transferor at will, ad nutum; but revocability may be provided for indirectly by means of a reserved power in the donor to dispose of the properties conveyed; and
+3.  That the transfer should be void if the transferor should survive the transferee.
 On irrevocability
 The Court thus said in Austria-Magat that the express “irrevocability” of the donation is the “distinctive standard that identifies the document as a donation inter vivos.” Here, the donors plainly said that it is “our will that this Donation Mortis Causa shall be irrevocable and shall be respected by the surviving spouse.” The intent to make the donation irrevocable becomes even clearer by the proviso that a surviving donor shall respect the irrevocability of the donation. Consequently, the donation was in reality a donation inter vivos.
 On the reservation of rights
@@ -26,11 +26,11 @@ On doubt
 Finally, as Justice J. B. L. Reyes said in Puig v. Peñaflorida, in case of doubt, the conveyance should be deemed a donation inter vivos rather than mortis causa, in order to avoid uncertainty as to the ownership of the property subject of the deed.
 Legal basis
 The SC resolved the issue through doctrine and prior rulings, not by applying a codal provision in the body of the decision:
-Concepcion v. Concepcion: the donor’s label does not change the nature of a donation.
-Austria-Magat v. CA and Aluad v. Aluad: irrevocability, the characteristics of a donation mortis causa, reservation of rights and acceptance.
-Puig v. Peñaflorida: doubt is resolved in favor of a donation inter vivos.
-Heirs of Sevilla v. Sevilla: acceptance makes the donee the absolute owner.
-Maxim: nemo dat quod non habet (no one can give what he does not have).
+• Concepcion v. Concepcion: the donor’s label does not change the nature of a donation.
+• Austria-Magat v. CA and Aluad v. Aluad: irrevocability, the characteristics of a donation mortis causa, reservation of rights and acceptance.
+• Puig v. Peñaflorida: doubt is resolved in favor of a donation inter vivos.
+• Heirs of Sevilla v. Sevilla: acceptance makes the donee the absolute owner.
+• Maxim: nemo dat quod non habet (no one can give what he does not have).
 A footnote, attached to the narration of the CA’s ruling, reproduces Arts. 728 and 805 of the Civil Code. Art. 728 is the link to succession:
 Art. 728. Donations which are to take effect upon the death of the donor partake of the nature of testamentary provisions, and shall be governed by the rules established in the Title on Succession.
 Ratio decidendi
@@ -46,30 +46,16 @@ Review notes: definition and concept of succession
 These notes are a study aid, not part of the ruling. The decision does not define succession or cite Art. 774.
 Definition (Art. 774, Civil Code). “Succession is a mode of acquisition by virtue of which the property, rights and obligations to the extent of the value of the inheritance, of a person are transmitted through his death to another or others either by his will or by operation of law.”
 Elements of the concept
-It is a mode of acquiring ownership (see also Art. 712).
-What passes is the inheritance: property, rights and obligations not extinguished by death (Art. 776). Liability for obligations is limited to the value of the inheritance.
-Death is what transmits. Rights to the succession are transmitted from the moment of the decedent’s death (Art. 777).
-It takes place by will (testamentary), by operation of law (legal or intestate), or both (mixed) (Arts. 778 and 780).
+• It is a mode of acquiring ownership (see also Art. 712).
+• What passes is the inheritance: property, rights and obligations not extinguished by death (Art. 776). Liability for obligations is limited to the value of the inheritance.
+• Death is what transmits. Rights to the succession are transmitted from the moment of the decedent’s death (Art. 777).
+• It takes place by will (testamentary), by operation of law (legal or intestate), or both (mixed) (Arts. 778 and 780).
 How the case illustrates it
-Point
-Donation mortis causa
-Donation inter vivos (this case)
-Governing rules
-Succession (Art. 728)
-Donations
-When ownership passes
-Upon the donor’s death
-Upon perfection by acceptance, during the donor’s lifetime
-Revocability
-Revocable at will
-Generally irrevocable, subject to grounds provided by law
-Form
-Must comply with the formalities of a will
-Must comply with the formalities of a donation
-Acceptance during donor’s lifetime
-Not required
-Required
-
+Point	Donation mortis causa	Donation inter vivos (this case)
+Governing rules	Succession (Art. 728)	Donations
+When ownership passes	Upon the donor’s death	Upon perfection by acceptance, during the donor’s lifetime
+Revocability	Revocable at will	Generally irrevocable, subject to grounds provided by law
+Form	Must comply with the formalities of a will	Must comply with the formalities of a donation
+Acceptance during donor’s lifetime	Not required	Required
 Bar takeaway. Look at the terms of the deed, not its title. If ownership passes only at death and the transfer remains revocable, it is mortis causa and succession rules apply. If it is irrevocable and accepted, it is inter vivos, even if it says it will be “operative” upon death. The property has already left the donor, so he can no longer assign it.
 Sample answer to “What is succession, and did Jarabini acquire by succession?” Succession is a mode of acquisition by which a person’s property, rights and obligations, to the extent of the value of the inheritance, are transmitted through death by will or by operation of law (Art. 774). Jarabini did not acquire her share by succession. She acquired it by donation inter vivos, because the deed was irrevocable and she accepted it during the donors’ lifetime.
-
