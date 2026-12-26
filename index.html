@@ -150,10 +150,14 @@
       line-height: 1.65;
     }
 
-    .pane-middle .pane-body,
-    .pane-right .pane-body {
+    .pane-middle .pane-body {
       text-align: justify;
       font-size: calc(0.95rem * var(--font-scale));
+    }
+
+    .pane-right .pane-body {
+      text-align: justify;
+      font-size: 0.84rem;
     }
 
     /* Syllabus Tree */
@@ -281,49 +285,49 @@
       display: none;
     }
 
-    /* Digest Card (Light Theme matching previous colors) */
+    /* Digest Card (Light Theme matching previous colors & 1st pane size) */
     .digest-card {
       text-align: left;
     }
 
     .digest-topic-label {
       color: var(--digest-topic);
-      font-size: 0.82rem;
+      font-size: 0.78rem;
       font-weight: 800;
       letter-spacing: 0.08em;
       text-transform: uppercase;
-      margin-bottom: 6px;
+      margin-bottom: 4px;
     }
 
     .digest-case-title {
       color: var(--digest-title);
-      font-size: 1.35em;
+      font-size: 1.15rem;
       font-weight: bold;
       line-height: 1.25;
-      margin: 0 0 8px 0;
+      margin: 0 0 6px 0;
     }
 
     .digest-citation {
       color: var(--text-muted);
-      font-size: 0.78em;
-      margin-bottom: 14px;
+      font-size: 0.78rem;
+      margin-bottom: 12px;
     }
 
     .digest-section {
       border-top: 1px solid var(--digest-border);
-      padding-top: 12px;
-      margin-top: 14px;
+      padding-top: 10px;
+      margin-top: 12px;
     }
 
     .digest-section-header {
-      font-size: 0.82em;
+      font-size: 0.78rem;
       font-weight: 800;
       letter-spacing: 0.08em;
       text-transform: uppercase;
-      margin-bottom: 8px;
+      margin-bottom: 6px;
       display: flex;
       align-items: center;
-      gap: 8px;
+      gap: 6px;
     }
 
     .sec-facts .digest-section-header { color: var(--sec-facts); }
@@ -336,11 +340,11 @@
     .digest-section-body {
       color: var(--digest-text);
       text-align: justify;
-      line-height: 1.65;
+      line-height: 1.6;
     }
 
     .digest-section-body p {
-      margin: 0 0 12px 0;
+      margin: 0 0 10px 0;
     }
 
     /* Post-it Note Panel */
@@ -352,7 +356,7 @@
       border-radius: 6px;
       padding: 10px;
       text-align: left;
-      font-size: 0.9rem;
+      font-size: 0.84rem;
     }
 
     .note-panel textarea {
@@ -363,7 +367,7 @@
       border-radius: 4px;
       padding: 8px;
       font-family: inherit;
-      font-size: 0.9rem;
+      font-size: 0.84rem;
       background: #fffdf0;
       resize: vertical;
     }
@@ -379,7 +383,7 @@
     .empty-state {
       color: var(--text-muted);
       font-style: italic;
-      font-size: 0.95rem;
+      font-size: 0.84rem;
     }
 
     .meta-bar {
