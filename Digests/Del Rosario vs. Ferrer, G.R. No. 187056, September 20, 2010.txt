@@ -51,6 +51,25 @@ What passes is the inheritance: property, rights and obligations not extinguishe
 Death is what transmits. Rights to the succession are transmitted from the moment of the decedent’s death (Art. 777).
 It takes place by will (testamentary), by operation of law (legal or intestate), or both (mixed) (Arts. 778 and 780).
 How the case illustrates it
+Point
+Donation mortis causa
+Donation inter vivos (this case)
+Governing rules
+Succession (Art. 728)
+Donations
+When ownership passes
+Upon the donor’s death
+Upon perfection by acceptance, during the donor’s lifetime
+Revocability
+Revocable at will
+Generally irrevocable, subject to grounds provided by law
+Form
+Must comply with the formalities of a will
+Must comply with the formalities of a donation
+Acceptance during donor’s lifetime
+Not required
+Required
 
 Bar takeaway. Look at the terms of the deed, not its title. If ownership passes only at death and the transfer remains revocable, it is mortis causa and succession rules apply. If it is irrevocable and accepted, it is inter vivos, even if it says it will be “operative” upon death. The property has already left the donor, so he can no longer assign it.
 Sample answer to “What is succession, and did Jarabini acquire by succession?” Succession is a mode of acquisition by which a person’s property, rights and obligations, to the extent of the value of the inheritance, are transmitted through death by will or by operation of law (Art. 774). Jarabini did not acquire her share by succession. She acquired it by donation inter vivos, because the deed was irrevocable and she accepted it during the donors’ lifetime.
+
