@@ -1,0 +1,102 @@
+I’ll pull the full decision first, then write the digest here in the chat.
+
+# Maglasang v. Heirs of Cabatingan
+
+G.R. No. 131953, June 5, 2002 · SC First Division · Austria-Martinez, J.
+
+**Subject:** Basic Succession: Introduction and General Principles
+
+## Facts
+
+Conchita executed four deeds of donation over parcels of land in favor of her brother Nicolas, and of Estela and Merly. Each deed stated that the donation was made out of love and affection and provided:
+
+> “to become effective upon the death of the DONOR; PROVIDED, HOWEVER, that in the event that the DONEE should die before the DONOR, the present donation shall be deemed automatically rescinded and of no further force and effect”
+
+Each donee accepted the “donation mortis causa” in the deed. The deeds were acknowledged before a notary public but were not executed with the formalities required of wills.
+
+Conchita died. The heirs of Corazon and other relatives sued to annul the deeds, claiming they were donations mortis causa that did not comply with the formalities of wills. Nicolas, Estela and Merly countered that the donations were inter vivos.
+
+## Issue
+
+Are the deeds donations inter vivos, or donations mortis causa that partake of the nature of testamentary provisions and must comply with the formalities of a will?
+
+## Ruling
+
+They are **donations mortis causa**, and they are **void**. The following are quoted verbatim from the decision.
+
+**On the nature of a donation mortis causa**
+
+> In a donation mortis causa, “the right of disposition is not transferred to the donee while the donor is still alive.” In determining whether a donation is one of mortis causa, the following characteristics must be taken into account:
+>
+> (1) It conveys no title or ownership to the transferee before the death of the transferor; or what amounts to the same thing, that the transferor should retain the ownership (full or naked) and control of the property while alive;
+>
+> (2) That before his death, the transfer should be revocable by the transferor at will, ad nutum; but revocability may be provided for indirectly by means of a reserved power in the donor to dispose of the properties conveyed; and
+>
+> (3) That the transfer should be void if the transferor should survive the transferee.
+
+**On the effectivity clause**
+
+> In the present case, the nature of the donations as mortis causa is confirmed by the fact that the donations do not contain any clear provision that intends to pass proprietary rights to petitioners prior to Cabatingan’s death. The phrase “to become effective upon the death of the DONOR” admits of no other interpretation but that Cabatingan did not intend to transfer the ownership of the properties to petitioners during her lifetime.
+
+**On “love and affection”**
+
+> That the donations were made “in consideration of the love and affection of the donor” does not qualify the donations as inter vivos because transfers mortis causa may also be made for the same reason.
+
+**On the rescission clause**
+
+> The herein subject deeds expressly provide that the donation shall be rescinded in case petitioners predecease Conchita Cabatingan. As stated in Reyes v. Mosqueda, one of the decisive characteristics of a donation mortis causa is that the transfer should be considered void if the donor should survive the donee. This is exactly what Cabatingan provided for in her donations.
+
+**On the formalities**
+
+> The deeds in question although acknowledged before a notary public of the donor and the donee, the documents were not executed in the manner provided for under the above-quoted provisions of law.
+
+## Legal basis
+
+**Provisions relied upon (Civil Code)**
+
+- **Art. 728:** donations that take effect upon the donor’s death partake of the nature of testamentary provisions.
+- **Art. 805:** a will, other than a holographic will, must be subscribed by the testator and attested and subscribed by three or more credible witnesses. It also sets the rules on signing each page and on the attestation clause.
+- **Art. 806:** every will must be acknowledged before a notary public by the testator **and the witnesses**.
+
+**Prior rulings applied**
+
+- **Reyes v. Mosqueda** (citing Bonsato v. CA): the characteristics of a donation mortis causa.
+- **National Treasurer v. Vda. de Meimban:** a similar “effective upon the death of the donor” clause made the donation mortis causa.
+- **Alejandro v. Geraldez**, as quoted in Meimban:
+
+> If the donation is made in contemplation of the donor’s death, meaning that the full or naked ownership of the donated properties will pass to the donee because of the donor’s death, then it is at that time that the donation takes effect, and it is a donation mortis causa which should be embodied in a last will and testament.
+
+## Ratio decidendi
+
+> Considering that the disputed donations are donations mortis causa, the same partake of the nature of testamentary provisions and as such, said deeds must be executed in accordance with the requisites on solemnities of wills and testaments under Articles 805 and 806 of the Civil Code
+
+## Fallo
+
+> WHEREFORE, the petition is hereby DENIED for lack of merit.
+
+This left standing the RTC’s partial judgment declaring the four deeds void. That judgment also declared the parties heirs of Conchita and hereditary co-owners of the properties, citing Art. 777.
+
+## Review notes: definition and concept of succession
+
+*These notes are a study aid, not part of the ruling. The decision does not define succession.*
+
+**Definition (Art. 774, Civil Code).** “Succession is a mode of acquisition by virtue of which the property, rights and obligations to the extent of the value of the inheritance, of a person are transmitted through his death to another or others either by his will or by operation of law.”
+
+**Elements of the concept**
+
+- It is a **mode of acquisition**.
+- What passes is the decedent’s property, rights and obligations not extinguished by death (Art. 776).
+- **Death** transmits them, from the moment it occurs (Art. 777).
+- It takes place by **will**, by **operation of law**, or both (Arts. 778 and 780).
+
+**How the case illustrates it**
+
+- **Effect at death:** Conchita intended ownership to pass only when she died, so the transfer belonged to the law on succession.
+- **Form:** A disposition of this kind must be made with the formalities of a will. A notarized deed of donation is not enough.
+- **Result:** The void deeds transferred nothing to the donees as such. Any share they take in these properties comes to them as heirs, if they qualify.
+
+**Bar takeaway.** “Effective upon the death of the donor,” plus automatic rescission if the donee dies first, points to a donation mortis causa. Without the formalities of a will, it is void. Compare Del Rosario v. Ferrer, where express irrevocability made the donation inter vivos despite its “mortis causa” caption.
+
+## Source
+
+[Full decision, SC E-Library](https://elibrary.judiciary.gov.ph/thebookshelf/showdocs/4/51124)
