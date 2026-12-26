@@ -1,0 +1,88 @@
+## Facts
+
+Spouses Romarico and Dolores opened a joint savings account and executed a survivorship agreement with the bank. They agreed that the money deposited was property of both, withdrawable by either during their lifetime, and that after the death of either, it would belong solely to the survivor.
+
+Dolores died leaving two wills that named Rowena as executrix. During the probate proceedings, Romarico asked for authority to sell estate properties to reimburse his advances for estate taxes, claiming that he had paid them partly with his own funds withdrawn from the joint account.
+
+Rowena opposed, contending that the funds were conjugal and part of Dolores’s estate. The CA held that the agreement was a conveyance mortis causa that lacked the formalities of a will or, if inter vivos, a prohibited donation between spouses.
+
+## Issue
+
+Is a survivorship agreement between spouses over a joint bank account a disposition mortis causa that must comply with the formalities of a will, such that the balance forms part of the deceased spouse’s estate?
+
+## Ruling
+
+**No.** It is a valid aleatory contract, and the balance belongs to the surviving spouse. The following are quoted verbatim from the decision.
+
+**Not a disposition mortis causa**
+
+> The conveyance in question is not, first of all, one of mortis causa, which should be embodied in a will. A will has been defined as "a personal, solemn, revocable and free act by which a capacitated person disposes of his property and rights and declares or complies with duties to take effect after his death." In other words, the bequest or device must pertain to the testator. In this case, the monies subject of savings account No. 35342-038 were in the nature of conjugal funds[.]
+
+**Presumption of conjugal ownership**
+
+> There is no showing that the funds exclusively belonged to one party, and hence it must be presumed to be conjugal, having been acquired during the existence of the marita[l] relations.
+
+**Not a donation**
+
+> Neither is the survivorship agreement a donation inter vivos, for obvious reasons, because it was to take effect after the death of one party. Secondly, it is not a donation between the spouses because it involved no conveyance of a spouse's own properties to the other.
+
+**Nature of the agreement**
+
+> The validity of the contract seems debatable by reason of its "survivor-take-all" feature, but in reality, that contract imposed a mere obligation with a term, the term being death. Such agreements are permitted by the Civil Code.
+
+**Limitation**
+
+The Court reiterated this warning from *Rivera v. People’s Bank and Trust Co.*:
+
+> But although the survivorship agreement is per se not contrary to law its operation or effect may be violative of the law. For instance, if it be shown in a given case that such agreement is a mere cloak to hide an inofficious donation, to transfer property in fraud of creditors, or to defeat the legitime of a forced heir, it may be assailed and annulled upon such grounds.
+
+No such unlawful purpose was shown here.
+
+## Legal basis
+
+- **Art. 2010, Civil Code**, as quoted by the Court:
+
+> ART. 2010. By an aleatory contract, one of the parties or both reciprocally bind themselves to give or to do something in consideration of what the other shall give or do upon the happening of an event which is uncertain, or which is to occur at an indeterminate time.
+
+- **Other provisions:** The decision also relies on Art. 1193 (obligations with a term), Art. 160 (presumption of conjugal property) and Arts. 793, 794 and 930 (on property disposed of by will).
+- **Prior rulings:** *Rivera v. People’s Bank and Trust Co.* and *Macam v. Gatmaitan* had upheld survivorship agreements.
+
+## Ratio decidendi
+
+> The conclusion is accordingly unavoidable that Mrs. Vitug having predeceased her husband, the latter has acquired upon her death a vested right over the amounts under savings account No. 35342-038 of the Bank of America. Insofar as the respondent court ordered their inclusion in the inventory of assets left by Mrs. Vitug, we hold that the court was in error. Being the separate property of petitioner, it forms no more part of the estate of the deceased.
+
+## Fallo
+
+> WHEREFORE, the decision of the respondent appellate court, dated June 29, 1987, and its resolution, dated February 9, 1988, are SET ASIDE.
+>
+> No costs.
+>
+> SO ORDERED.
+
+## Review notes: definition and concept of succession
+
+*These notes are a study aid, not part of the ruling. The decision defines a will but does not define succession or cite Art. 774.*
+
+**Definition (Art. 774, Civil Code).** “Succession is a mode of acquisition by virtue of which the property, rights and obligations to the extent of the value of the inheritance, of a person are transmitted through his death to another or others either by his will or by operation of law.”
+
+**Elements of the concept**
+
+- It is a mode of acquisition.
+- It covers property, rights and obligations not extinguished by death (Art. 776).
+- Transmission happens through death, and rights vest from that moment (Art. 777).
+- It takes place by will or by operation of law (see also Art. 778).
+
+**How Vitug illustrates it**
+
+| Point | Succession | Survivorship agreement |
+|---|---|---|
+| Source of the right | Will or law | Contract |
+| Triggering event | Death | Death of one party, with the other surviving |
+| Property involved | Forms part of the decedent’s estate | Passes to the survivor outside the estate |
+| Formalities of a will | Required for testamentary succession | Not required |
+
+**Bar takeaway.** Not every transfer that takes effect at death is succession. Romarico acquired the balance by virtue of a contract, not as Dolores’s heir. The agreement may still be annulled if it is used to hide an inofficious donation, defraud creditors or defeat a forced heir’s legitime.
+
+**Sample answer to “Did Romarico acquire the funds by succession?”** No. Succession transmits a decedent’s property, rights and obligations through death, by will or by operation of law (Art. 774). Romarico acquired the balance under a survivorship agreement, an aleatory contract under Art. 2010. It therefore did not form part of Dolores’s estate.
+
+**Source:** [Full decision, ChanRobles](https://chanrobles.com/scdecisions/jurisprudence1990/mar1990/gr_82027_1990.php)
