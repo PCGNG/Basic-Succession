@@ -108,6 +108,27 @@
       border-color: var(--accent);
     }
 
+    /* Open in New Tab link button */
+    .open-tab-btn {
+      display: inline-flex;
+      align-items: center;
+      gap: 4px;
+      text-decoration: none;
+      border: 1px solid var(--border);
+      background: #ffffff;
+      color: var(--primary);
+      padding: 5px 10px;
+      border-radius: 5px;
+      font-size: 0.85rem;
+      font-family: inherit;
+      transition: all 0.15s ease;
+    }
+
+    .open-tab-btn:hover {
+      background: #eef4fb;
+      border-color: var(--primary);
+    }
+
     /* Main 3-pane layout */
     .workspace {
       display: grid;
@@ -502,6 +523,9 @@
   <div class="pane pane-middle">
     <div class="pane-header">
       <span id="overviewTitle">Topic Overview</span>
+      <div class="meta-bar">
+        <a id="openTopicPdfTabBtn" class="open-tab-btn" href="#" target="_blank" rel="noopener noreferrer" style="display:none;" title="Open topic PDF in a new tab">↗ Open in New Tab</a>
+      </div>
     </div>
     <div class="pane-body" id="overviewContainer">
       <p class="empty-state">Select a topic or subtopic on the left to load its overview from <code>Overviews/</code> or PDF from <code>PDFs/</code>.</p>
@@ -515,6 +539,7 @@
       <div class="meta-bar">
         <button id="pasteRichBtn" title="Paste formatted digest (keeps bold, italics & tables)">📋 Paste</button>
         <button id="casePdfToggleBtn" title="Toggle PDF for this case">📄 PDF</button>
+        <a id="openCasePdfTabBtn" class="open-tab-btn" href="#" target="_blank" rel="noopener noreferrer" style="display:none;" title="Open case PDF in a new tab">↗ Open in New Tab</a>
         <button id="pinNoteBtn" title="Toggle Case Digest Note">📌 Note</button>
         <button id="markReadBtn" title="Mark case as read">Mark as Read</button>
         <button id="copyRatioBtn" title="Copy Ratio Decidendi">Copy Ratio</button>
@@ -700,15 +725,19 @@
     currentTopicTitle = topicTitle;
     const titleEl = document.getElementById("overviewTitle");
     const container = document.getElementById("overviewContainer");
+    const openTabBtn = document.getElementById("openTopicPdfTabBtn");
     const clean = sanitizeFilename(topicTitle);
 
     if (pdfMode) {
       titleEl.textContent = `PDF: ${topicTitle}`;
-      const pdfPath = `PDFs/${clean}.pdf`;
-      container.innerHTML = `<iframe class="pdf-viewer" src="${encodeURI(pdfPath)}"></iframe>`;
+      const pdfUrl = encodeURI(`PDFs/${clean}.pdf`);
+      openTabBtn.href = pdfUrl;
+      openTabBtn.style.display = "inline-flex";
+      container.innerHTML = `<iframe class="pdf-viewer" src="${pdfUrl}"></iframe>`;
       return;
     }
 
+    openTabBtn.style.display = "none";
     titleEl.textContent = `Overview: ${topicTitle}`;
     container.innerHTML = `<p class="empty-state">Loading <code>Overviews/${clean}.txt</code>...</p>`;
     const text = await fetchText(`Overviews/${clean}.txt`);
@@ -775,6 +804,7 @@
     currentCase = caseObj;
     const titleEl = document.getElementById("digestTitle");
     const container = document.getElementById("digestContainer");
+    const openCaseTabBtn = document.getElementById("openCasePdfTabBtn");
     const clean = sanitizeFilename(caseObj.title);
 
     titleEl.textContent = casePdfMode ? `PDF: ${caseObj.title}` : caseObj.title;
@@ -785,12 +815,16 @@
     });
 
     if (casePdfMode) {
-      const pdfPath = `PDFs/${clean}.pdf`;
-      container.innerHTML = `<iframe class="pdf-viewer" src="${encodeURI(pdfPath)}"></iframe>`;
+      const pdfUrl = encodeURI(`PDFs/${clean}.pdf`);
+      openCaseTabBtn.href = pdfUrl;
+      openCaseTabBtn.style.display = "inline-flex";
+      container.innerHTML = `<iframe class="pdf-viewer" src="${pdfUrl}"></iframe>`;
       appendRichPastePanel(container, caseObj);
       appendNotePanel(container, caseObj);
       return;
     }
+
+    openCaseTabBtn.style.display = "none";
 
     // If user pasted a rich formatted digest, render it directly with bold, italics & tables preserved
     if (state.richDigests[caseObj.id]) {
