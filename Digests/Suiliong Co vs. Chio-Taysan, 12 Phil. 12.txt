@@ -1,0 +1,72 @@
+## Facts
+
+Avelina borrowed money from Francisca and delivered the title deeds to her land as security. The transaction was not recorded in the land registry.
+
+Avelina died intestate in 1903, after the new Code of Civil Procedure had taken effect in 1901. Her daughter, Silvina, was judicially declared her sole heir, and the land was registered in Silvina’s name.
+
+Silvina later borrowed money from an insurance company and mortgaged the same land. Administration proceedings over Avelina’s estate followed, where Francisca’s claim was filed and approved. Suiliong & Co., as the insurance company’s liquidator, sued to foreclose the mortgage. Francisca intervened, claiming a superior right.
+
+## Issue
+
+Did Silvina, as Avelina’s sole heir, succeed to the land free from Avelina’s debts, so that the mortgage Silvina constituted prevails over the claim of Francisca, Avelina’s creditor?
+
+## Ruling
+
+**No.** The following are quoted verbatim from the decision.
+
+**On the old rule**
+
+> Under these and co-related provisions of the Civil Code, a sole and exclusive heir (as defined in article 660 of the Civil Code) became the owner of the property and was charged with the obligations of the deceased at the moment of his death, upon precisely the same terms and conditions as the property was held and as the obligations had been incurred by the deceased prior to his death, save only that when he accepted the inheritance, “with benefit of an inventory” he was not held liable for the debts and obligations of the deceased beyond the value of the property which came into his hands.
+
+**On the change in the rule**
+
+> But both the substantive and procedural law touching rights of succession and their enforcement, which were in force in these Islands when the new Code of Civil Procedure went into effect, have, to a greater or less degree, been repealed or modified by its enactment; and we are of opinion that, under the provisions of the new code, the heir is not as such personally responsible for the debts of the deceased, in whole or in part; and on the other hand, the property of the deceased comes to him charged with the debts of the deceased, so that he can not alienate or charge it free of such debts, until and unless they are extinguished either by payment, prescription, or satisfaction in one or other of the modes recognized by law.
+
+**On who is an “heir”**
+
+> These provisions of the new code clearly demonstrate that the terms heredero and legatario, as defined in the Civil Code (art. 660), are not synonymous with the words “heir” and “legatee,” as used in the new code; the word “heir” in the new code being technically applicable only to a relative taking property of an intestate by virtue of the laws of descent, devisee and legatee being reserved for all persons whether relatives or not, taking respectively real or personal property by virtue of a will; while heredero in the Civil Code was applicable not only to one who would be called an “heir,” under the provisions of the new code, but also to one, whether relative or not, who took what might be called “a residuary estate under a will” (el que sucede a titulo universal).
+
+## Legal basis
+
+- **Arts. 657, 660 and 661, Spanish Civil Code:** transmission at death, the definition of heir and legatee, and the heir’s succession to all rights and obligations.
+- **Secs. 597, 644, 695, 727, 729, 731, 733 and 749, Code of Civil Procedure:** administration of estates and payment of the decedent’s debts.
+- **Art. 33, Mortgage Law:** cited on the effect of the improper registry entry.
+- **Pavia v. De la Rosa, 8 Phil. 70:** cited on the creditor’s lien arising upon death.
+
+On the repeal, the Court stated:
+
+> An examination more especially of sections 597, 644, 695, 727, 729, 731, 733, and 749 of the Code of Civil Procedure, read together with the remaining provisions for the administration of the estates of deceased persons, clearly indicates that the provisions of articles 660 and 661 of the Civil Code have been abrogated.
+
+## Ratio decidendi
+
+> Examining the facts in the case at bar, in the light of the doctrine as to the law of succession as thus modified and amended by the new Code of Civil Procedure, which went into effect prior to the death of Avelina Caballero, it is evident that her death created a lien upon her property in favor of the intervener Francisca Jose, for the payment of the debt contracted by her during her lifetime, and that this lien ought to have and has priority to any lien created upon this property by the heir of the deceased;
+
+## Fallo
+
+> The judgment of the trial court should, therefore, be modified in accordance with the forgoing principles, and the record will be returned to the trial court where judgment will be entered modifying the judgment, by providing that the proceeds of the sale of the land under the foreclosure proceedings will be deposited with the clerk of the court, where it will be retained until the amount of the debt due the intervener and unpaid in the course of the administration of the estate of Avelina Caballero shall have been ascertained, whereupon the said funds shall be applied: first, to extinguish the unpaid residue, if any, of the claim of the intervener; second, to pay the debt due the plaintiff in this action; and finally, the residue, if any, to be paid to the estate of the deceased; the intervener to have her costs in this action in both instances. So ordered.
+
+## Review notes: subjective element of succession
+
+*These notes are a study aid, not part of the ruling. The decision does not use the term “subjective element.”*
+
+The **subjective element** refers to the **persons** involved in succession:
+
+1. **Decedent:** the person whose property is transmitted. If he left a will, he is also called the testator (Art. 775, Civil Code).
+2. **Successors:** those called to the succession. An **heir** is called to the whole or an aliquot portion of the inheritance by will or by law. **Devisees** and **legatees** receive specific real and personal property, respectively, by will (Art. 782).
+
+| Person in the case | Role | Effect |
+|---|---|---|
+| Avelina | Decedent | Her death transmitted her estate, burdened with her debts |
+| Silvina | Intestate heir | Could not convey the land free of those debts |
+| Francisca | Creditor, not a successor | Had priority over the heir’s mortgagee |
+| Suiliong & Co. | Liquidator of the heir’s creditor | Recovers only after Francisca’s unpaid claim |
+
+**Present law.** Read the 1908 definition of “heir” as historical. Art. 782 now covers heirs called either by will or by law. Arts. 774 and 776 transmit property, rights and obligations to the extent of the value of the inheritance.
+
+**Bar takeaway.** An heir takes the decedent’s property subject to the decedent’s debts. Creditors of the estate are paid ahead of the heir’s own creditors as to that property.
+
+**Sample answer to “What is the subjective element of succession?”** It consists of the persons in succession: the decedent, whose estate is transmitted, and the successors, namely the heirs, devisees and legatees. In *Suiliong*, Avelina was the decedent and Silvina her heir. Silvina could not defeat Francisca’s claim because the property passed to her charged with Avelina’s debt.
+
+## Source
+
+[Full decision, ChanRobles](https://chanrobles.com/cralaw/1908novemberdecisions.php?id=358)
