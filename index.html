@@ -447,9 +447,9 @@
       font-style: italic;
     }
 
-    /* Post-it Note Panel */
+    /* Post-it Note Panel (now at top of 3rd pane so it is always visible when toggled) */
     .note-panel {
-      margin-top: 16px;
+      margin-bottom: 14px;
       background: #fff9db;
       color: #1b2a41;
       border: 1px solid #f0d77b;
@@ -461,7 +461,7 @@
 
     .note-panel textarea {
       width: 100%;
-      min-height: 100px;
+      min-height: 90px;
       margin-top: 6px;
       border: 1px solid #e6cb66;
       border-radius: 4px;
@@ -805,15 +805,30 @@
       <strong>📌 Case Notes — ${escapeHtml(caseObj.title)}</strong>
       <textarea id="noteTextarea" placeholder="Type your notes for this case digest...">${escapeHtml(noteVal)}</textarea>
     `;
-    container.appendChild(panel);
+    // Prepend so the note panel is always visible right at the top of the 3rd pane
+    container.prepend(panel);
 
     const textarea = document.getElementById("noteTextarea");
     if (textarea) {
       textarea.addEventListener("input", () => {
         state.notes[caseObj.id] = textarea.value;
         saveState();
+        updateNoteButton();
       });
     }
+    updateNoteButton();
+  }
+
+  function updateNoteButton() {
+    const btn = document.getElementById("pinNoteBtn");
+    const panel = document.getElementById("notePanel");
+    if (!currentCase) {
+      btn.classList.remove("active");
+      return;
+    }
+    const isOpen = panel && panel.style.display !== "none";
+    const hasNote = !!(state.notes[currentCase.id] && state.notes[currentCase.id].trim());
+    btn.classList.toggle("active", isOpen || hasNote);
   }
 
   async function loadCaseDigest(caseObj) {
@@ -1068,7 +1083,11 @@
   document.getElementById("pasteRichBtn").onclick = () => {
     const panel = document.getElementById("richPastePanel");
     if (!panel) return;
-    panel.style.display = panel.style.display === "none" ? "block" : "none";
+    const isOpening = panel.style.display === "none";
+    panel.style.display = isOpening ? "block" : "none";
+    if (isOpening) {
+      document.getElementById("digestContainer").scrollTop = 0;
+    }
   };
 
   document.getElementById("fontUpBtn").onclick = () => {
@@ -1084,7 +1103,14 @@
   document.getElementById("pinNoteBtn").onclick = () => {
     const panel = document.getElementById("notePanel");
     if (!panel) return;
-    panel.style.display = panel.style.display === "none" ? "block" : "none";
+    const isOpening = panel.style.display === "none";
+    panel.style.display = isOpening ? "block" : "none";
+    if (isOpening) {
+      document.getElementById("digestContainer").scrollTop = 0;
+      const ta = document.getElementById("noteTextarea");
+      if (ta) ta.focus();
+    }
+    updateNoteButton();
   };
 
   document.getElementById("markReadBtn").onclick = () => {
