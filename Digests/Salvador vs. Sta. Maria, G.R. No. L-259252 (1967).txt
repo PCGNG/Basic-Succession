@@ -1,0 +1,78 @@
+## Facts
+
+Celestino sold several parcels of land to spouses Alfonso and Anatolia. Claiming that the sale was void for lack of consideration, Celestino sued them for reconveyance.
+
+While the case was pending, Celestino died, leaving a will. Twenty-one alleged heirs substituted him as plaintiffs. His will was separately admitted to probate, and Dominador was appointed executor. The persons named in the will did not entirely match the 21 substituted heirs.
+
+In the reconveyance case, final judgment ordered the lands reconveyed in favor of the 21 heirs. Meanwhile, the probate court had ordered one parcel, Lot 6, sold to pay claims against the estate. Titles to the parcels were later issued in the names of the 21, and the reconveyance court ordered the sale proceeds released to them.
+
+The probate court, however, ordered that the proceeds be released to the administrator to pay the estate’s debts. The 21 heirs did not dispute the debts but argued that the properties were theirs, not the estate’s, and so were not liable.
+
+## Issue
+
+Upon Celestino’s death, did his heirs acquire an enforceable right to the reconveyed lands and the sale proceeds as their own, free from the payment of the estate’s debts?
+
+## Ruling
+
+**No.** The properties remain part of the estate and are subject to its debts. The following are quoted verbatim from the decision.
+
+**On the nature of the heirs’ rights**
+
+> It is a settled point of law that the right of heirs to specific, distributive shares of inheritance does not become finally determinable until all the debts of the estate are paid. Until then, in the face of said claims, their rights cannot be enforced, are inchoate, and subject to the existence of a residue after payment of the debts (Castellvi de Raquiza v. Castellvi, L-17630, October 31, 1963; Jimoga-on v. Belmonte, 84 Phil. 545; Sec. 1, Rule 90, Rules of Court).
+
+**On the reconveyance in the heirs’ names**
+
+> Said contention is self-refuting. Petitioners rely for their rights on their alleged character as heirs of Celestino; as such, they were substituted in the reconveyance case; the reconveyance to them was reconveyance to them as heirs of Celestino Salvador. It follows that the properties they claim are, even by their own reasoning, part of Celestino's estate. The right thereto as allegedly his heirs would arise only if said parcels of land are part of the estate of Celestino, not otherwise. Their having received the same, therefore, in the reconveyance action, was perforce in trust for the estate, subject to its obligations. They cannot distribute said properties among themselves as substituted heirs without the debts of the estate being first satisfied.
+
+**On who determines the shares**
+
+> As to the question of who will receive how much as heirs, the same is properly determinable by the settlement court, after payment of the debts (Pimentel v. Palanca, 5 Phil. 436; Maningat v. Castillo, 75 Phil. 532; Jimoga-on v. Belmonte, supra).
+
+## Legal basis
+
+- **Sec. 1, Rule 90, Rules of Court**, on distribution of the estate after debts and charges are provided for.
+- **Castellvi de Raquiza v. Castellvi** and **Jimoga-on v. Belmonte**: heirs’ rights to specific shares are inchoate until the debts are paid.
+- **Pimentel v. Palanca**, **Maningat v. Castillo** and **Jimoga-on**: the settlement court determines the shares after payment of debts.
+
+## Ratio decidendi
+
+> Their having received the same, therefore, in the reconveyance action, was perforce in trust for the estate, subject to its obligations.
+
+In short, a title issued in the heirs’ names *as heirs* does not remove the property from the estate or from liability for its debts.
+
+## Fallo
+
+> Wherefore, the petition for certiorari is denied, without costs. So ordered.
+
+## Review notes: causal element of succession
+
+*These notes are a study aid, not part of the ruling. The decision does not use the term “causal element” or cite Art. 777.*
+
+**Meaning.** The causal element is the **death of the decedent**. It is the event that opens succession and transmits rights. It may be actual death or presumed death under the rules on absence (Arts. 390–391, Civil Code).
+
+**Legal basis**
+
+- **Art. 774** provides that property, rights and obligations, to the extent of the value of the inheritance, are transmitted **through death**, by will or by operation of law.
+- **Art. 777** provides: “The rights to the succession are transmitted from the moment of the death of the decedent.”
+
+**The three elements in this case**
+
+| Element | Meaning | In this case |
+|---|---|---|
+| Subjective | Decedent and successors | Celestino and his heirs |
+| Objective | The inheritance | His property, rights and obligations, including the reconveyance claim |
+| **Causal** | **Death** | **Celestino’s death** |
+
+**Elaboration**
+
+- **Before death**, the heirs had only an expectancy. Celestino, as owner, pursued the reconveyance suit himself.
+- **At the moment of death**, rights to the succession passed, which is why the heirs could be substituted in the suit.
+- **After death but before the debts are paid**, the right exists but the specific shares are inchoate. The heirs take only what remains.
+
+**Bar takeaway.** Death transmits the right to succeed immediately, but it does not give heirs an unburdened right to specific property. “Transmitted at death” is different from “ready for distribution.”
+
+**Sample answer to “What is the causal element of succession, and what is its effect?”** The causal element is the decedent’s death, from which moment the rights to the succession are transmitted (Art. 777). However, as held in *Salvador v. Sta. Maria*, the heirs’ right to specific shares remains inchoate until the estate’s debts are paid. Thus, Celestino’s heirs could not keep the reconveyed properties free from those debts.
+
+## Source
+
+[Full decision, ChanRobles Virtual Law Library](https://chanrobles.com/scdecisions/jurisprudence1967/jun1967/gr_l-25952_1967.php)
