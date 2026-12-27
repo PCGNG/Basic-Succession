@@ -1,0 +1,80 @@
+## Facts
+
+Leon owned a titled parcel of land. He died in 1962 without issue, and his wife also died without issue. His heirs were his sisters, Romana and Gregoria, who have since died. Leonardo is Romana’s grandson. Gregoria’s heirs include Teodora, who is married to Lucimo Sr.
+
+Lucimo Sr. claimed that he bought the land in 1943 from one who had allegedly bought it from Leon. In 1979, he executed an affidavit claiming sole ownership and transferred the tax declaration to his name. Gregoria’s heirs later partitioned the land among themselves, excluding Leonardo.
+
+In 1997, Leonardo sued for partition. The RTC found the sales spurious, a finding that became final. It nevertheless held that the action had prescribed, counting 30 years from Leon’s death. The CA reversed and counted from Lucimo Sr.’s repudiation in 1979.
+
+## Issues
+
+1. When were the rights to Leon’s estate transmitted to his heirs, and what relationship did this create among those who succeeded to the property?
+2. Could Lucimo Sr., a relative of the family only by affinity, repudiate the resulting co-ownership and cause prescription to run against Leonardo?
+
+## Ruling
+
+The following are quoted verbatim from the decision.
+
+**On transmission by death**
+
+> Since Leon died without issue, his heirs are his siblings, Romana and Gregoria, who thus inherited the property in equal shares. In turn, Romana’s and Gregoria’s heirs – the parties herein – became entitled to the property upon the sisters’ passing. Under Article 777 of the Civil Code, the rights to the succession are transmitted from the moment of death.
+
+**On co-ownership among the heirs**
+
+> Thus, having succeeded to the property as heirs of Gregoria and Romana, petitioners and respondents became co-owners thereof.
+
+**On when prescription runs**
+
+> From the foregoing pronouncements, it is clear that the trial court erred in reckoning the prescriptive period within which Leonardo may seek partition from the death of Leon in 1962. Article 1141 and Article 494 (fifth paragraph) provide that prescription shall begin to run in favor of a co-owner and against the other co-owners only from the time he positively renounces the co-ownership and makes known his repudiation to the other co-owners.
+
+**On Lucimo Sr.**
+
+> In point of law, therefore, Lucimo Sr. is not a co-owner of the property; Teodora is. Consequently, he cannot validly effect a repudiation of the co-ownership, which he was never part of. For this reason, prescription did not run adversely against Leonardo, and his right to seek a partition of the property has not been lost.
+
+**On Leon’s ownership**
+
+> Leon’s ownership ceased only in 1962, upon his death when the property passed on to his heirs by operation of law.
+
+## Legal basis
+
+- **Art. 777, Civil Code:** transmission of successional rights at the moment of death.
+- **Art. 150, Family Code:** family relations, which the Court called the primary basis for succession, exclude relations by affinity.
+- **Art. 494, par. 5, Civil Code:** no prescription runs in favor of a co-owner or co-heir who expressly or impliedly recognizes the co-ownership.
+- **Art. 1141, Civil Code:** real actions over immovables prescribe after 30 years.
+- **Arts. 486, 493 and 494, par. 1, Civil Code:** rights of co-owners to use, dispose of their shares and demand partition.
+- **Robles v. CA:** requisites for prescription in favor of a co-owner. The Court quoted them as follows:
+
+> (1) the co-owner has performed unequivocal acts of repudiation amounting to an ouster of the other co-owners; (2) such positive acts of repudiation have been made known to the other co-owners; and (3) the evidence thereof is clear and convincing.
+
+## Ratio decidendi
+
+> One who is merely related by affinity to the decedent does not inherit from the latter and cannot become a co-owner of the decedent’s property. Consequently, he cannot effect a repudiation of the co-ownership of the estate that was formed among the decedent’s heirs.
+
+## Fallo
+
+> WHEREFORE, the Petition is DENIED. The assailed March 14, 2006 Decision and the September 7, 2006 Resolution of the Court of Appeals in CA-G.R. CV No. 74687are AFFIRMED.
+
+## Review notes: causal element of succession
+
+*These notes are a study aid, not part of the ruling. The decision does not use the term “causal element.”*
+
+**Meaning.** The causal element is **death**. It is the event that opens succession and transmits rights from the decedent to the successors.
+
+**Legal anchors**
+
+- **Art. 774:** property, rights and obligations, to the extent of the value of the inheritance, are transmitted *through death*.
+- **Art. 777:** “The rights to the succession are transmitted from the moment of the death of the decedent.”
+- **Arts. 390 and 391:** death may also be presumed. For opening succession, the general period of absence is 10 years, or 5 years if the absentee disappeared after age 75. Special rules, with a 4-year period, cover disappearance under dangerous circumstances.
+
+**Effects of death, as applied here**
+
+- Before 1962, Leon still owned the land, and his sisters had no vested successional right to it.
+- At his death, Romana and Gregoria succeeded immediately. No partition or new title was needed for their rights to vest.
+- When each sister died, her own heirs succeeded to her share, and the parties became co-owners.
+- Death started the co-ownership, but it did **not** start prescription. That required a clear repudiation by a co-owner, made known to the others.
+
+**Bar takeaway.** Successional rights vest at the moment of death. Heirs who inherit together become co-owners, and prescription does not run among them merely because time has passed since the death.
+
+**Sample answer to “What is the causal element of succession?”** It is the death of the decedent, which is the event that transmits the rights to the succession (Art. 777). In *Ining v. Vega*, Leon’s death passed his land to his sisters by operation of law. Their heirs later became co-owners, and Leonardo’s right to partition was not lost because no co-owner had validly repudiated the co-ownership.
+
+**Source:** [Full decision, SC E-Library](https://elibrary.judiciary.gov.ph/thebookshelf/showdocs/1/56133)
