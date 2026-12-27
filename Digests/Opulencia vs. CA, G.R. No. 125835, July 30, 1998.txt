@@ -1,0 +1,38 @@
+## Facts
+
+Demetrio left a will devising a lot to his daughter, Natalia. While probate was pending, Natalia, needing money, contracted to sell the lot to Simundac and Olivan and received a ₱300,000 downpayment. The offer was contingent on the court’s clearance of the will.
+
+Natalia later refused to perform, arguing that the contract was void without the probate court’s approval.
+
+## Issue
+
+May an heir validly contract to sell property devised to her, while probate is pending, without the probate court’s approval?
+
+## Ruling
+
+**Yes.** Rule 89, Sec. 7 did not apply because Natalia acted as heir, not as executrix or administratrix.
+
+> We emphasize that hereditary rights are vested in the heir or heirs from the moment of the decedent’s death. Petitioner, therefore, became the owner of her hereditary share the moment her father died. Thus, the lack of judicial approval does not invalidate the Contract to Sell, because the petitioner has the substantive right to sell the whole or a part of her share in the estate of her late father.
+
+On the effect on the estate proceedings:
+
+> Consequently, although the Contract to Sell was perfected between the petitioner and private respondents during the pendency of the probate proceedings, the consummation of the sale or the transfer of ownership over the parcel of land to the private respondents is subject to the full payment of the purchase price and to the termination and outcome of the testate proceedings.
+
+## Legal basis
+
+- **Art. 777, Civil Code:** rights to the succession pass from the moment of death.
+- **Rule 89, Sec. 7, Rules of Court:** held inapplicable.
+- **Jurisprudence:** *Jakosalem v. Rafols*; *Go Ong v. CA*; *De Borja v. Vda. de de Borja*.
+- **Estoppel:** Natalia could not renege on her representations after receiving payment.
+
+## Ratio decidendi
+
+An heir owns her hereditary share from the decedent’s death and may dispose of it without court approval, subject to the outcome of the estate proceedings.
+
+## Fallo
+
+> WHEREFORE, the petition is hereby DENIED and the assailed Decision of the Court of Appeals AFFIRMED. Costs against petitioner.
+
+**Review note:** Demetrio is the testator and Natalia is the successor. Since she takes real property by will, she is technically a **devisee** (Art. 782), although the Court calls her an heiress. The buyers acquire from her by contract, not by succession.
+
+[Full decision](https://elibrary.judiciary.gov.ph/thebookshelf/showdocs/4/36078)
