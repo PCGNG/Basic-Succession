@@ -1,0 +1,68 @@
+## Facts
+
+Siblings Cornelio, Valentina and Valeriana co-owned three parcels of land, with each entitled to one-third. During their lifetime, Valentina and Valeriana sold all their shares to Sebastian and Tarcila, Cornelio’s children by his first marriage. Cornelio did not know of or consent to the sale.
+
+Valentina, Cornelio and Valeriana later died intestate without having partitioned the property. Valentina and Valeriana died single.
+
+Arsenio and his siblings, Cornelio’s children by his second marriage, sued for partition and accounting. Tarcila and Sebastian’s side agreed to partition only Cornelio’s share, claiming that they already owned the shares of Valentina and Valeriana by virtue of the sale.
+
+## Issue
+
+May Arsenio and his siblings claim, through succession, any part of the pro indiviso shares that Valentina and Valeriana had sold before their deaths?
+
+## Ruling
+
+**No.** Only Cornelio’s one-third share remained for Arsenio and his siblings to share in. The following are quoted from the decision.
+
+**On the sale of the sisters’ shares**
+
+> We uphold the right of Valentina and Valeriana to thereby alienate their pro indiviso shares to Sebastian and Tarcila even without the knowledge or consent of their co-owner Cornelio because the alienation covered the disposition of only their respective interests in the common property. According to Article 493 of the Civil Code, each co-owner “shall have the full ownership of his part and of the fruits and benefits pertaining thereto, and he may therefore alienate, assign or mortgage it, and even substitute another person in its enjoyment, except when personal rights are involved,” but “the effect of the alienation or the mortgage, with respect to the co-owners, shall be limited to the portion which may be allotted to him in the division upon the termination of the co-ownership.”
+
+**On the resulting ownership**
+
+> In effect, Sebastian and Tarcila were co-owners of two-thirds of the property, with each of them having one-third pro indiviso share in the three lots, while the remaining one-third was co-owned by the heirs of Cornelio, namely, Sebastian, Tarcila and the petitioners.
+
+## Legal basis
+
+- **Art. 493, Civil Code:** a co-owner may alienate his or her undivided share.
+- **Arts. 500 and 1087, Civil Code:** mutual accounting and reimbursement upon partition.
+- **Rule 69, Rules of Court:** procedure for partition.
+- **Torres v. Lapinid:** cited for the rule that Cornelio’s successors could not validly assail the sale.
+
+## Ratio decidendi
+
+> Hence, the petitioners as the successors-in-interest of Cornelio could not validly assail the alienation by Valentina and Valeriana of their shares in favor of the respondents.
+
+> Moreover, with the Court having determined that the petitioners had no right in the two-thirds portion that had been validly alienated to Sebastian and Tarcila, the accounting of the fruits shall only involve the one-third portion of the property inherited from Cornelio.
+
+## Fallo
+
+> WHEREFORE, the Court AFFIRMS WITH MODIFICATION the decision of the Court of Appeals promulgated on November 30, 2010 in CA-G.R. CV No. 92920 in that the accounting is to be made only with respect to the fruits of the one-third portion of the property still under the co-ownership of all the parties; REMANDS the case to the Regional Trial Court, Branch 64, in Tarlac City for further proceedings in accordance with this decision, and to determine the technical metes and bounds and description of the proper share of each co-owner of the property covered by Transfer Certificate of Title No. 10612, including the improvements thereon, in accordance with the Civil Code and Rule 69 of the Rules of Court; and ORDERS the petitioners to pay the costs of suit.
+
+## Review notes: causal element of succession
+
+*These are study notes, not part of the ruling.*
+
+**Concept.** The causal element is usually identified as the **death of the decedent**. It is the event that opens succession and transmits the rights. Some authors instead treat the decedent’s will or the law as the causal element, so follow your professor’s classification.
+
+**Legal provisions**
+
+- **Art. 774:** property, rights and obligations are transmitted *through death*, either by will or by operation of law.
+- **Art. 777:** “The rights to the succession are transmitted from the moment of the death of the decedent.”
+
+**Effects**
+
+- Before death, an heir has only an expectancy.
+- At death, successional rights vest immediately, even without partition.
+- Only what the decedent still had at death can pass by succession.
+
+**Application**
+
+- The sisters’ shares passed to Sebastian and Tarcila **by sale**, during the sisters’ lifetime. Their later deaths could no longer transmit those shares.
+- Cornelio still owned his one-third when he died. His death transmitted it to his heirs, who became co-owners of that portion.
+
+**Bar takeaway.** Death transmits only what remains in the decedent’s estate. Property validly sold before death is no longer part of the inheritance.
+
+**Sample answer to “What is the causal element of succession, and how does it apply here?”** The causal element is the decedent’s death, from which successional rights are transmitted (Art. 777). Cornelio’s death passed his one-third share to his heirs. The deaths of Valentina and Valeriana passed no interest in the lots, because they had already validly sold their shares (Art. 493).
+
+**Source:** [Full decision, SC E-Library](https://elibrary.judiciary.gov.ph/thebookshelf/showdocs/4/62625)
