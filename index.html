@@ -292,13 +292,29 @@
     .icon-btn {
       border: none;
       background: transparent;
-      padding: 2px;
+      padding: 2px 4px;
+      border-radius: 4px;
       font-size: 0.9rem;
       cursor: pointer;
       color: #9aa5b1;
+      transition: all 0.15s ease;
     }
-    .icon-btn.starred { color: #f59e0b; }
-    .icon-btn.bookmarked { color: #007bff; }
+    .icon-btn:hover {
+      background: rgba(26, 75, 132, 0.08);
+    }
+    .icon-btn.starred {
+      color: #f59e0b;
+    }
+    .icon-btn.bm-btn {
+      opacity: 0.35;
+      filter: grayscale(100%);
+    }
+    .icon-btn.bm-btn.bookmarked {
+      opacity: 1;
+      filter: none;
+      background: #dbeafe;
+      box-shadow: inset 0 0 0 1px #93c5fd;
+    }
 
     .collapsed > .part-content,
     .collapsed > .topic-content,
@@ -1006,13 +1022,14 @@
     };
 
     const bmBtn = document.createElement("button");
-    bmBtn.className = "icon-btn" + (state.bookmarked[id] ? " bookmarked" : "");
+    bmBtn.className = "icon-btn bm-btn" + (state.bookmarked[id] ? " bookmarked" : "");
     bmBtn.textContent = "🔖";
-    bmBtn.title = "Bookmark case";
+    bmBtn.title = state.bookmarked[id] ? "Remove bookmark" : "Bookmark case";
     bmBtn.onclick = (e) => {
       e.stopPropagation();
       state.bookmarked[id] = !state.bookmarked[id];
       bmBtn.classList.toggle("bookmarked", state.bookmarked[id]);
+      bmBtn.title = state.bookmarked[id] ? "Remove bookmark" : "Bookmark case";
       saveState();
     };
 
