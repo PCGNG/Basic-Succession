@@ -1,0 +1,94 @@
+## Facts
+
+Petra died intestate. She was survived by her husband, Fortunato, and their children, Magna and Antonio. Another son, Carterio, had predeceased her, leaving a widow, Irenea, and a son, Macikequerox.
+
+In the settlement of Petra’s estate, Fortunato, Magna, Antonio and Macikequerox were declared her heirs, each entitled to one-fourth. Irenea claimed a share as Carterio’s surviving spouse, contending that she was a compulsory heir of her mother-in-law.
+
+## Issue
+
+Is a widow, whose husband predeceased his mother, an intestate heir of her mother-in-law and therefore entitled to succeed to the latter’s estate?
+
+## Ruling
+
+**No.** The following are quoted from the decision.
+
+**On who may be intestate heirs**
+
+> Intestate or legal heirs are classified into two (2) groups, namely, those who inherit by their own right, and those who inherit by the right of representation. Restated, an intestate heir can only inherit either by his own right, as in the order of intestate succession provided for in the Civil Code, or by the right of representation provided for in Article 981 of the same law.
+
+**On the daughter-in-law**
+
+> There is no provision in the Civil Code which states that a widow (surviving spouse) is an intestate heir of her mother-in-law. The entire Code is devoid of any provision which entitles her to inherit from her mother-in-law either by her own right or by the right of representation. The provisions of the Code which relate to the order of intestate succession (Articles 978 to 1014) enumerate with meticulous exactitude the intestate heirs of a decedent, with the State as the final intestate heir. The conspicuous absence of a provision which makes a daughter-in-law an intestate heir of the deceased all the more confirms Our observation. If the legislature intended to make the surviving spouse an intestate heir of the parent-in-law, it would have so provided in the Code.
+
+**On Art. 887 (compulsory heirs)**
+
+> The aforesaid provision of law refers to the estate of the deceased spouse in which case the surviving spouse (widow or widower) is a compulsory heir. It does not apply to the estate of a parent-in-law.
+
+**On her relation to the estate**
+
+> Indeed, the surviving spouse is considered a third person as regards the estate of the parent-in-law.
+
+**On Art. 999**
+
+> By the same token, the provision of Article 999 of the Civil Code aforecited does not support petitioner’s claim. A careful examination of the said Article confirms that the estate contemplated therein is the estate of the deceased spouse.
+
+**On representation**
+
+> Article 971 explicitly declares that Macikequerox Rosales is called to succession by law because of his blood relationship. He does not succeed his father, Carterio Rosales (the person represented) who predeceased his grandmother, Petra Rosales, but the latter whom his father would have succeeded. Petitioner cannot assert the same right of representation as she has no filiation by blood with her mother-in-law.
+
+**On Carterio’s inchoate right**
+
+> Petitioner however contends that at the time of the death of her husband Carterio Rosales he had an inchoate or contingent right to the properties of Petra Rosales as compulsory heir. Be that as it may, said right of her husband was extinguished by his death that is why it is their son Macikequerox Rosales who succeeded from Petra Rosales by right of representation. He did not succeed from his deceased father, Carterio Rosales.
+
+## Legal basis (Civil Code)
+
+| Provision | Subject | Application |
+|---|---|---|
+| Arts. 970 and 971 | Nature of representation | The representative is called by law and succeeds the decedent, not the person represented |
+| Arts. 978 to 1014 | Order of intestate succession | A daughter-in-law is not listed |
+| Arts. 980 to 982 | Succession of children and descendants | Magna and Antonio inherit in their own right; Macikequerox by representation |
+| Art. 887 | Compulsory heirs | “Widow or widower” refers to the estate of the deceased spouse |
+| Art. 999 | Share of surviving spouse with children | Also refers to the estate of the deceased spouse |
+
+The SC also relied on **Lachenal v. Salas**, which treated a son-in-law as a third person with respect to the estate of his parent-in-law.
+
+## Ratio decidendi
+
+> Accordingly, it is Our considered opinion, and We so hold, that a surviving spouse is not an intestate heir of his or her parent-in-law.
+
+The reasons are those quoted above: no provision of law calls a daughter-in-law to the succession, and she cannot represent her husband because she has no blood relationship with the decedent.
+
+## Fallo
+
+> WHEREFORE, in view of the foregoing, the Petition is hereby DENIED for lack of merit, with costs against the petitioner. Let this case be remanded to the trial court for further proceedings.
+
+## Review notes: subjective element of succession
+
+*These notes are a study aid, not part of the ruling. The decision does not use the term “subjective element.”*
+
+**Concept.** The subjective element refers to the **persons** in succession: the one whose estate is transmitted and those who receive it.
+
+- **Decedent (Art. 775):** the person whose property is transmitted through succession, with or without a will. If there is a will, he or she is also called the testator.
+- **Heirs (Art. 782):** persons called to the succession by will or by operation of law.
+- **Devisees and legatees (Art. 782):** persons given real property and personal property, respectively, by will.
+
+**Capacity.** A successor must generally be living when the succession opens, except in cases of representation (Art. 1025). A child already conceived may also succeed, subject to the conditions of law.
+
+**Application to the case**
+
+| Person | Role | Reason |
+|---|---|---|
+| Petra | Decedent | Her estate is being transmitted |
+| Fortunato | Heir in his own right | Surviving spouse |
+| Magna and Antonio | Heirs in their own right | Children |
+| Macikequerox | Heir by representation | Grandson taking Carterio’s place |
+| Carterio | Person represented | Predeceased Petra, so he did not inherit |
+| Irenea | Not a legal heir | No law calls her to Petra’s estate |
+
+**Bar takeaway.** Affinity alone does not make a person a legal heir of a parent-in-law. Irenea could have received something from Petra through a valid will, out of the free portion, but Petra died intestate.
+
+**Sample answer to “What is the subjective element of succession, and is Irenea included?”** The subjective element consists of the persons involved: the decedent and the successors, namely the heirs, devisees and legatees. Irenea is not among Petra’s successors. She is not an intestate heir of her mother-in-law, either in her own right or by representation. Her son, Macikequerox, succeeds by representation because of his blood relationship with Petra.
+
+## Source
+
+[Full decision, ChanRobles Virtual Law Library](https://chanrobles.com/cralaw/1987februarydecisions.php?id=72)
