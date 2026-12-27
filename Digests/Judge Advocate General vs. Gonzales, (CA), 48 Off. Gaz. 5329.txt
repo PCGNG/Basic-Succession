@@ -1,0 +1,57 @@
+## Facts
+
+Gonzales, a soldier, was declared missing in action on May 7, 1942, when the army surrendered to the Japanese. Nothing was heard of him since then. His presumed death, and when it occurred, came into question.
+
+*The sources I found don't say who the claimants were or what property or benefit was at stake.*
+
+## Issue
+
+For purposes of succession, when is a soldier who went missing in action in time of war deemed to have died?
+
+## Ruling (as reported, not verbatim)
+
+- The CA held that the soldier must have died on or before May 7, 1942.
+- A law journal note reports that the CA treated the legal presumption as one of death but not of the time of death.
+- The SC's decision in *Eastern Shipping Lines v. Lucero* quotes an NLRC ruling which read *Gonzales* to mean that death is not presumed until seven years after 1942.
+
+These fit together if you separate two questions: **when the presumption arises** and **when the person is deemed to have died**. That reconciliation is my reading, not a quote from the CA.
+
+## Legal basis
+
+I can't confirm which provisions or doctrines the CA itself relied on. The journal note says it leaned toward Anglo-American authorities.
+
+For review, these are the related Civil Code provisions. The disappearance happened before the Code took effect, so don't present them as the CA's stated basis.
+
+> **Art. 777.** The rights to the succession are transmitted from the moment of the death of the decedent.
+
+> **Art. 391.** The following shall be presumed dead for all purposes, including the division of the estate among the heirs: … (2) A person in the armed forces who has taken part in war, and has been missing for four years; …
+
+## Ratio decidendi (study formulation)
+
+A presumption of death establishes the *fact* of death. It does not by itself fix the *moment* of death. Where a person disappeared in circumstances of danger, such as war, death may be placed at or about the time of disappearance, and successional rights are reckoned from then.
+
+## Fallo
+
+Not available in the sources I found.
+
+## Causal element of succession
+
+**The elements**
+
+- **Subjective:** the decedent and the heirs, devisees or legatees.
+- **Objective:** the inheritance.
+- **Causal:** what brings about the transmission.
+
+**What the causal element is.** Jurado's commentary explains that the efficient cause is the decedent's will, expressed in a testament or presumed by law. Death is the condition, but it is also more than that: it is the very reason for succession, and its final cause.
+
+**Why death matters**
+
+- Before death, an heir has only a mere hope or expectancy.
+- At death, rights to the succession are transmitted (Art. 777).
+- The rule covers both actual and presumed death.
+
+**Application to Gonzales.** Deeming him dead as of his disappearance fixes the point for determining who his successors are. An heir must be alive and qualified at that time.
+
+**Sample bar answer.** The causal element of succession is the decedent's death, which gives effect to the decedent's will, whether expressed in a testament or presumed by law. Rights to the succession are transmitted from that moment (Art. 777). Where death is only presumed, the time of death must still be determined. For a soldier missing in war, *Gonzales* is cited as placing it on or before the date he went missing.
+
+To complete the verbatim ruling and fallo, ask a law school library for the Official Gazette volume above. Paste the text here and I'll finish the digest in the chat.
