@@ -1,0 +1,85 @@
+## Facts
+
+Agripino had six children by his first marriage: Eleuterio, Agripino Jr., Agapita, Getulia, Rosario and Celerina. He had five children by his second marriage to Ignacia: Gracia, Godofredo, Violeta, Estela and Emma. Getulia died before Agripino and was survived by seven children.
+
+Agripino left a will stating that his children by the first marriage would no longer share in his estate because they had already received their shares during his lifetime. The whole inheritance went to the children of the second marriage. The will contained no express disinheritance, legacy or betterment. It was admitted to probate. The finding, contrary to the will’s statement, was that the estate remained intact as to the supposed advances of property. Eleuterio and the other heirs of the first marriage claimed their shares.
+
+## Issue
+
+May the children of the second marriage, instituted as heirs to the whole estate, exclude the children and grandchildren from the first marriage who were given no share in the will but were not expressly disinherited?
+
+## Ruling
+
+**No.** There was preterition. The institution of heirs was annulled and total intestacy followed. The passages below are quoted verbatim.
+
+**On what preterition is** (1941)
+
+> Preterition consists in the omission in the testator's will of the forced heirs or anyone of them, either because they are not mentioned therein, or, though mentioned, they are neither instituted as heirs nor are expressly disinherited.
+
+> In the instant case, while the children of the first marriage were mentioned in the will, they were not accorded any share in the heriditary [sic] property, without expressly being disinherited. It is, therefore, a clear case of preterition as contended by appellants. The omission of the forced heirs or anyone of them, whether voluntary or involuntary, is a preterition if the purpose to disinherit is not expressly made or is not at least manifest.
+
+**On why it was not disinheritance** (1941)
+
+> True, the testator expressly denied them any share in his estate; but the denial was predicated, not upon the desire to disinherit, but upon the belief, mistaken though it was, that the children by the first marriage had already received more than their corresponding shares in his lifetime in the form of advancement.
+
+**On the effect** (1941)
+
+> Except as to "legacies and betterments" which "shall be valid in so far as they are not inofficious" (art. 814 of the Civil Code), preterition avoids the institution of heirs and gives rise to intestate succession.
+
+**On who then inherits** (1943)
+
+> In such instance, according to article 814, the testamentary disposition containing the institution of heirs should be not only reduced but annulled in its entirety and all the forced heirs, including the omitted ones, are entitled to inherit in accordance with the law of intestate succession.
+
+## Legal basis
+
+**Art. 814 of the old Civil Code**, the controlling provision, as quoted by the Court in 1943:
+
+> The preterition of one or of all of the forced heirs in the direct line, whether living at the execution of the will or born after the death of the testator, shall annul the institution of heirs; but the legacies and betterments shall be valid in so far as they are not inofficious.
+>
+> The preterition of the widower or widow does not annul the institution; but the person omitted shall retain all the rights granted to him by articles 834, 835, 836, and 837 of this Code.
+
+The Court also held that **Art. 851** (defective disinheritance) and **Art. 817** (reduction of inofficious dispositions) did not govern. It cited **Arts. 825 and 828** on betterments.
+
+## Ratio decidendi
+
+> This is, accordingly, a case of preterition governed by article 814 of the Civil Code, which provides that the institution of heirs shall be annulled and intestate succession should be declared open.
+
+> Preterition, generally speaking, is due merely to mistake or inadvertence without which the testator may be presumed to treat alike all his children.
+
+## Fallo
+
+**1941 Decision**
+
+> Judgment of the Court of Appeals is reversed and that of the trial court affirmed, without prejudice to the widow's legal usufruct, with costs against respondents.
+
+**1943 Resolution**
+
+> Motion for reconsideration is hereby denied.
+
+## Review notes: subjective element of succession
+
+*These notes are a study aid, not part of the ruling. The Court did not use the term “subjective element.”*
+
+**Meaning.** The subjective element refers to the **persons** in succession: the one who transmits and those who receive.
+
+- **Decedent** is the person whose property is transmitted. If he left a will, he is also called the testator (Art. 775, New Civil Code).
+- **Heir** is a person called to the succession by will or by operation of law (Art. 782).
+- **Devisees and legatees** receive gifts of real and personal property, respectively, by will (Art. 782).
+- **Compulsory heirs** (“forced heirs” in the case) are those for whom the law reserves a legitime (Arts. 886 and 887).
+- **Capacity to succeed** generally requires the successor to be living when succession opens, except in proper cases of representation (Art. 1025).
+
+**Application**
+
+| Person | Role |
+|---|---|
+| Agripino | Decedent and testator |
+| Children of the second marriage | Instituted heirs and compulsory heirs |
+| Surviving children of the first marriage | Compulsory heirs given nothing under the will |
+| Getulia’s children | Grandchildren who take by representation |
+| Ignacia | Surviving spouse, with a legal usufruct |
+
+**Present law.** Preterition is now in **Art. 854** of the New Civil Code. It still annuls the institution of heir, while devises and legacies remain valid insofar as they are not inofficious.
+
+**Bar takeaway.** A testator may choose his heirs only within the limits of the legitime. Omitting a compulsory heir in the direct line, without valid disinheritance, annuls the institution of heir. If there are no devises or legacies, the whole estate passes by intestacy.
+
+**Sources:** [1941 Decision](https://chanrobles.com/scdecisions/jurisprudence1941/jun1941/gr_l-47799_1941.php) · [1943 Resolution](https://lawphil.net/judjuris/juri1943/may1943/gr_47799_1943.html)
