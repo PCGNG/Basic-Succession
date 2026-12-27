@@ -1,0 +1,85 @@
+## Facts
+
+Spouses Javier and Eulalia died leaving properties to their nine children, among them Espiridion, Jorgia, Matea and Pedro. These four allegedly kept their shares undivided, managed them as partners, and used the profits to buy more lands.
+
+Espiridion administered the properties. He died without leaving legitimate descendants, and Pedro took over. Matea then died, leaving her son Nicolas. Pedro later died, leaving four daughters under the guardianship of his widow, Luisa.
+
+Jorgia and Nicolas, the latter represented by his father Donato, sought partition. They claimed that Espiridion’s share passed only to Pedro, Jorgia and Matea, and that the properties should now be divided in three equal parts among Jorgia, Nicolas and Pedro’s daughters. Luisa denied the allegations. She possessed the lands in Bogo, claimed they belonged to her and Pedro, and presented documents for some of them. Jorgia and Nicolas presented no titles.
+
+## Issue
+
+May the partnership of Espiridion, Jorgia, Matea and Pedro limit succession to Espiridion’s share to his partner-siblings, to the exclusion of other relatives called by law to inherit from him?
+
+## Ruling
+
+**No.** The partnership cannot alter who succeeds by law. Partition was also denied because Jorgia and Nicolas failed to prove co-ownership.
+
+The passages below are quoted from the decision, with obvious scanning errors corrected.
+
+**On who succeeds to Espiridion**
+
+> Moreover, for the purposes of the partition demanded, it must be remembered that the hereditary succession of the deceased Espiridion Barte, who it is said left no legitimate descendants at his death, should be divided among his eight brothers and sisters who may have survived him, and in case any of these have died, the children of his deceased brother or sister, that is, his nephews and nieces per stirpes, are entitled to share in his inheritance, according to the provisions of articles 946, 947, and 948 of the Civil Code, the last cited of which prescribes: "Should brothers survive with nephews, children of brothers of the whole blood, the former shall inherit per capita and the latter per stirpes," representing their respective fathers or mothers, brothers or sisters of the deceased.
+
+**On Jorgia’s own heirs**
+
+> The record does not show whether Jorgia Barte left any legitimate heir at her death, and if she did not, her collateral relatives succeed her in the manner provided by law.
+
+**On the effect of the partnership**
+
+> It is to be noted that the partnership contract entered into by the four brothers and sisters can not affect the hereditary rights which belong to the relatives of the deceased predecessor in interest nor alter the order prescribed by law for testate or intestate successions. (Arts. 744, 763, 806, 808, 913, 946, Civil Code.)
+
+**On proof of co-ownership**
+
+> So that he who demands or claims a partition of the property must have the status of a coproprietor or coowner of the property the partition of which is asked for
+
+> A mere affirmation without proofs is insufficient
+
+## Legal basis
+
+These refer to the **old Civil Code** and the Code of Civil Procedure then in force.
+
+- **Arts. 946, 947 and 948, Civil Code:** succession of brothers, sisters, nephews and nieces.
+- **Arts. 744, 763, 806, 808, 913 and 946, Civil Code:** cited for the rule that the partnership cannot alter hereditary rights or the legal order of succession.
+- **Art. 1068, Civil Code:** a partition legally made gives each heir exclusive ownership of the property awarded to him.
+- **Secs. 181 and 183, Code of Civil Procedure:** who may compel partition and what the complaint must show.
+
+## Ratio decidendi
+
+The controlling principle for this topic is the passage above on the effect of the partnership: **the law, not a private agreement among some relatives, determines who succeeds and in what order.**
+
+The denial of partition also rests on a second ground: a person demanding partition must prove that he is a co-owner.
+
+## Fallo
+
+> For the foregoing reasons, it is proper, in our opinion, with a reversal of the judgment appealed from, to declare, and we do hereby declare, that the partition prayed for be denied, and to absolve, as we do hereby absolve, the defendant Luisa Ravilan from the complaint, without special finding as to costs.
+
+## Review notes: subjective element of succession
+
+*These notes are a study aid, not part of the ruling. The decision does not use the term “subjective element.”*
+
+**Concept.** The subjective element refers to the **persons** in succession:
+
+1. **Decedent:** the person whose property is transmitted, called a testator if he left a will (Art. 775, present Civil Code).
+2. **Successors:** an **heir** is called by will or by law. **Devisees** and **legatees** receive real and personal property, respectively, by will (Art. 782).
+
+A successor must generally be living when the succession opens, except where representation is proper (Art. 1025).
+
+**Application**
+
+| Person | Role |
+|---|---|
+| Espiridion | Decedent whose succession was discussed |
+| Siblings who survived him | Heirs in their own right, per capita |
+| Children of siblings who died before him | Heirs by representation, per stirpes |
+| Pedro and Matea | Survived Espiridion, so they were his heirs and later became decedents themselves |
+| Pedro’s daughters and Nicolas | Take Pedro’s and Matea’s shares through their parents’ own succession, not by representing them in Espiridion’s |
+
+**Present counterparts:** old Art. 948 is now reflected in **Arts. 975 and 1005**, and old Art. 1068 in **Art. 1091**.
+
+**Bar takeaway.** Partnership or co-management does not make someone an heir, and it does not remove an heir whom the law calls.
+
+**Sample answer to “What is the subjective element of succession?”** It consists of the persons involved: the decedent, whose property, rights and obligations are transmitted, and the successors, namely the heirs, devisees and legatees. In *Rodriguez*, Espiridion’s siblings, and the children of any who had died, could not be excluded by a partnership among only four of the siblings.
+
+## Source
+
+[Full decision, Lawyerly (17 Phil. 63)](https://lawyerly.ph/juris/view/cf05)
