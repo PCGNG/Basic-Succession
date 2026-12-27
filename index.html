@@ -285,7 +285,7 @@
 
     .case-actions {
       display: flex;
-      gap: 4px;
+      gap: 3px;
       flex-shrink: 0;
       align-items: center;
     }
@@ -293,7 +293,7 @@
     .icon-btn {
       border: none;
       background: transparent;
-      padding: 2px 4px;
+      padding: 2px 3px;
       border-radius: 4px;
       font-size: 0.9rem;
       cursor: pointer;
@@ -309,13 +309,15 @@
     .icon-btn.starred {
       color: #4169e1;
     }
-    .icon-btn.bm-btn svg {
+    .icon-btn.bm-btn svg,
+    .icon-btn.note-icon-btn svg {
       width: 14px;
       height: 14px;
       fill: currentColor;
       display: block;
     }
-    .icon-btn.bm-btn.bookmarked {
+    .icon-btn.bm-btn.bookmarked,
+    .icon-btn.note-icon-btn.has-note {
       color: #4169e1;
       background: transparent;
     }
@@ -799,12 +801,21 @@
     };
   }
 
-  function appendNotePanel(container, caseObj) {
+  function updateSyllabusNoteIcon(caseId) {
+    const hasNote = !!(state.notes[caseId] && state.notes[caseId].trim());
+    const btn = document.querySelector(`.case-item[data-id="${CSS.escape(caseId)}"] .note-icon-btn`);
+    if (btn) {
+      btn.classList.toggle("has-note", hasNote);
+      btn.title = hasNote ? "View/edit case note" : "Add case note";
+    }
+  }
+
+  function appendNotePanel(container, caseObj, openNotes = false) {
     const noteVal = state.notes[caseObj.id] || "";
     const panel = document.createElement("div");
     panel.className = "note-panel";
     panel.id = "notePanel";
-    panel.style.display = "none";
+    panel.style.display = openNotes ? "block" : "none";
     panel.innerHTML = `
       <strong>📌 Case Notes — ${escapeHtml(caseObj.title)}</strong>
       <textarea id="noteTextarea" placeholder="Type your notes for this case digest...">${escapeHtml(noteVal)}</textarea>
@@ -817,7 +828,11 @@
         state.notes[caseObj.id] = textarea.value;
         saveState();
         updateNoteButton();
+        updateSyllabusNoteIcon(caseObj.id);
       });
+      if (openNotes) {
+        textarea.focus();
+      }
     }
     updateNoteButton();
   }
@@ -834,7 +849,7 @@
     btn.classList.toggle("active", isOpen || hasNote);
   }
 
-  async function loadCaseDigest(caseObj) {
+  async function loadCaseDigest(caseObj, openNotes = false) {
     currentCase = caseObj;
     const titleEl = document.getElementById("digestTitle");
     const container = document.getElementById("digestContainer");
@@ -854,7 +869,7 @@
       openCaseTabBtn.style.display = "inline-flex";
       container.innerHTML = `<iframe class="pdf-viewer" src="${pdfUrl}"></iframe>`;
       appendRichPastePanel(container, caseObj);
-      appendNotePanel(container, caseObj);
+      appendNotePanel(container, caseObj, openNotes);
       return;
     }
 
@@ -872,7 +887,7 @@
         </div>
       `;
       appendRichPastePanel(container, caseObj);
-      appendNotePanel(container, caseObj);
+      appendNotePanel(container, caseObj, openNotes);
       return;
     }
 
@@ -885,7 +900,7 @@
       container.innerHTML = `<p class="empty-state">No digest file found at <code>Digests/${clean}.txt</code>.</p>`;
     }
     appendRichPastePanel(container, caseObj);
-    appendNotePanel(container, caseObj);
+    appendNotePanel(container, caseObj, openNotes);
   }
 
   function updateReadButton() {
@@ -1028,6 +1043,17 @@
     const actions = document.createElement("div");
     actions.className = "case-actions";
 
+    const hasNote = !!(state.notes[id] && state.notes[id].trim());
+    const noteBtn = document.createElement("button");
+    noteBtn.className = "icon-btn note-icon-btn" + (hasNote ? " has-note" : "");
+    noteBtn.innerHTML = `<svg viewBox="0 0 24 24" aria-hidden="true"><path d="M19 3H5a2 2 0 0 0-2 2v14a2 2 0 0 0 2 2h9l7-7V5a2 2 0 0 0-2-2zm-5 15.5V14h4.5L14 18.5zM7 7h10v2H7V7zm0 4h10v2H7v-2zm0 4h5v2H7v-2z"/></svg>`;
+    noteBtn.title = hasNote ? "View/edit case note" : "Add case note";
+    noteBtn.onclick = (e) => {
+      e.stopPropagation();
+      loadOverview(topicTitle);
+      loadCaseDigest({ id, title, topicTitle }, true);
+    };
+
     const starBtn = document.createElement("button");
     starBtn.className = "icon-btn" + (state.starred[id] ? " starred" : "");
     starBtn.textContent = "★";
@@ -1051,6 +1077,7 @@
       saveState();
     };
 
+    actions.appendChild(noteBtn);
     actions.appendChild(starBtn);
     actions.appendChild(bmBtn);
     li.appendChild(span);
