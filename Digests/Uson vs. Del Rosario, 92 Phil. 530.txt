@@ -1,0 +1,73 @@
+## Facts
+
+Faustino was lawfully married to Uson. They executed a public document agreeing to separate, under which Uson received a parcel of land as alimony and renounced her right to inherit any other property that Faustino might leave.
+
+Faustino had four illegitimate children with his common-law wife, Del Rosario. He died in 1945, before the new Civil Code took effect, leaving five parcels of land. Del Rosario took possession of them, and Uson sued to recover ownership and possession.
+
+Del Rosario and the children argued that Uson had renounced her inheritance, and that the new Civil Code, effective in 1950, gave the children successional rights retroactively. They also claimed that while Faustino was lying in state, Uson agreed to assign the lands to the children. This claim was disputed.
+
+## Issue
+
+Did Faustino’s death immediately vest in Uson the ownership of the lands, so that successional rights later granted by the new Civil Code to his illegitimate children could no longer impair it?
+
+## Ruling
+
+**Yes.** The following are quoted from the decision.
+
+**On transmission at the moment of death**
+
+> With this background, it is evident that when Faustino Nebreda died in 1945 the five parcels of land he was seized of at the time passed from the moment of his death to his only heir, his widow Maria Uson (Article 657, old Civil Code). As this Court aptly said, “The property belongs to the heirs at the moment of the death of the ancestor as completely as if the ancestor had executed and delivered to them a deed for the same before his death” (Ilustre vs. Alaras Frondosa, 17 Phil., 321). From that moment, therefore, the rights of inheritance of Maria Uson over the lands in question became vested.
+
+**On the renunciation before death**
+
+> The claim of the defendants that Maria Uson had relinquished her right over the lands in question because she expressly renounced to inherit any future property that her husband may acquire and leave upon his death in the deed of separation they had entered into on February 21, 1931, cannot be entertained for the simple reason that future inheritance cannot be the subject of a contract nor can it be renounced (1 Manresa, 123, sixth edition; Tolentino on Civil Code, p. 12; Osorio vs. Osorio and Ynchausti Steamship Co., 41 Phil., 531).
+
+**On the retroactivity of the new Civil Code**
+
+> As already stated in the early part of this decision, the right of ownership of Maria Uson over the lands in question became vested in 1945 upon the death of her late husband and this is so because of the imperative provision of the law which commands that the rights to succession are transmitted from the moment of death (Article 657, old Civil Code). The new right recognized by the new Civil Code in favor of the illegitimate children of the deceased cannot, therefore, be asserted to the impairment of the vested right of Maria Uson over the lands in dispute.
+
+**On the alleged assignment**
+
+> [S]aid assignment, if any, partakes of the nature of a donation of real property, inasmuch as it involves no material consideration, and in order that it may be valid it shall be made in a public document and must be accepted either in the same document or in a separate one (Article 633, old Civil Code). Inasmuch as this essential formality has not been followed, it results that the alleged assignment or donation has no valid effect.
+
+## Legal basis
+
+- **Art. 657, old Civil Code:** rights to succession are transmitted from the moment of death.
+- **Art. 2253, new Civil Code:** newly declared rights apply retroactively only if they do not impair vested rights of the same origin.
+- **Arts. 2264 and 287, new Civil Code:** these were invoked for the children’s claim, which the SC rejected.
+- **Art. 633, old Civil Code:** formalities for a donation of real property.
+- **Doctrines:** future inheritance cannot be contracted upon or renounced (*Osorio*), and property belongs to the heirs at the moment of death (*Ilustre*).
+
+## Ratio decidendi
+
+Successional rights are transmitted at the moment of the decedent’s death. The heir’s right then becomes vested and cannot be impaired by rights that a later law creates. Before that death, the future inheritance cannot be renounced.
+
+## Fallo
+
+> Wherefore, the decision appealed from is affirmed, without costs.
+
+The affirmed decision ordered Del Rosario and the children to restore ownership and possession of the lands to Uson.
+
+## Review notes: causal element of succession
+
+*These notes are a study aid, not part of the ruling. The decision does not use the term “causal element.”*
+
+**Meaning.** The causal element is the **death of the decedent**. It is the event that opens succession and transmits the rights. The other elements usually discussed are the persons (decedent and successors) and the object (the inheritance).
+
+**Provisions**
+
+- **Art. 774:** property, rights and obligations are transmitted “through his death.”
+- **Art. 777:** rights to the succession are transmitted from the moment of death. This is the counterpart of old Art. 657.
+- **Arts. 390 and 391:** death may also be presumed, under the conditions stated there.
+
+**Effects, as applied to Uson**
+
+1. **Before death, there is only an expectancy.** Uson’s renunciation during Faustino’s lifetime had no effect. See also Art. 1347 on contracts over future inheritance.
+2. **At death, the right vests.** No court declaration or delivery was needed for Uson’s right to vest in 1945.
+3. **The date of death fixes the governing law.** Faustino died under the old Civil Code, so the children could not use the new Code to defeat Uson’s vested right.
+
+**Bar takeaway.** Ask first *when the decedent died*. That moment determines when the rights passed and which law applies.
+
+**Sample answer to “What is the causal element of succession?”** It is the death of the decedent, because successional rights are transmitted only from that moment (Art. 777). In *Uson*, Faustino’s death in 1945 immediately vested ownership in his widow, so the later law favoring his illegitimate children could not divest her.
+
+**Source:** [Full decision, Lawyerly](https://lawyerly.ph/juris/view/c3408)
