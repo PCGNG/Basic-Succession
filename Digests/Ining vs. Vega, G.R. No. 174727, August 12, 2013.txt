@@ -1,0 +1,53 @@
+## Facts
+
+Leon died without issue in 1962, leaving a titled lot. His heirs were his sisters, Romana and Gregoria. Leonardo is Romana’s grandson, while the Inings are Gregoria’s successors.
+
+Lucimo Sr., husband of Gregoria’s granddaughter Teodora, claimed that he had bought the lot, a sale found to be spurious. In 1979, he executed an affidavit claiming sole ownership and had the tax declaration transferred to his name. Leonardo sued for partition in 1997. The Inings invoked prescription and laches.
+
+## Issue
+
+Can a person related to the decedent’s family only by affinity become a co-owner of the inheritance and repudiate the co-ownership among the heirs?
+
+## Ruling
+
+**No.**
+
+> Since Leon died without issue, his heirs are his siblings, Romana and Gregoria, who thus inherited the property in equal shares. In turn, Romana’s and Gregoria’s heirs the parties herein became entitled to the property upon the sisters’ passing. Under Article 777 of the Civil Code, the rights to the succession are transmitted from the moment of death.
+
+> Indeed, he is not an heir of Gregoria; he is merely Antipolo’s son-in-law, being married to Antipolo’s daughter Teodora. Under the Family Code, family relations, which is the primary basis for succession, exclude relations by affinity.
+
+> In point of law, therefore, Lucimo Sr. is not a co-owner of the property; Teodora is. Consequently, he cannot validly effect a repudiation of the co-ownership, which he was never part of. For this reason, prescription did not run adversely against Leonardo, and his right to seek a partition of the property has not been lost.
+
+## Legal basis
+
+- **Art. 777, Civil Code:** transmission at death.
+- **Art. 150, Family Code:** family relations.
+- **Arts. 486, 493, 494 and 1141, Civil Code:** co-ownership and prescription.
+- **Jurisprudence:** *Robles v. CA*, on the requisites of repudiation.
+
+## Ratio decidendi
+
+> One who is merely related by affinity to the decedent does not inherit from the latter and cannot become a co-owner of the decedent’s property. Consequently, he cannot effect a repudiation of the co-ownership of the estate that was formed among the decedent’s heirs.
+
+## Fallo
+
+> WHEREFORE, the Petition is DENIED. The assailed March 14, 2006 Decision and the September 7, 2006 Resolution of the Court of Appeals in CA-G.R. CV No. 74687 are AFFIRMED.
+
+**Review note:** Leon is the original decedent. Romana and Gregoria are his heirs, and they later became decedents themselves. Lucimo Sr. is not a successor.
+
+[Full decision](https://lawyerly.ph/juris/view/cdb45)
+
+---
+
+# Review synthesis: subjective element of succession
+
+The subjective element consists of the **persons** in succession: the **decedent**, called a testator if there is a will (Art. 775), and the **successors**, namely heirs, devisees and legatees (Art. 782).
+
+| Case | Decedent | Key point on the persons |
+|---|---|---|
+| *Rosales* | Petra | A daughter-in-law is not an heir; a grandchild may represent |
+| *Opulencia* | Demetrio | A successor may deal with her share from the moment of death |
+| *Lee* | Dr. Juvencio | Some heirs cannot prejudice the others by selling specific property |
+| *Ining* | Leon | A relative by affinity neither inherits nor becomes a co-heir |
+
+**Sample bar answer:** The subjective element refers to the decedent and those called to succeed him by will or by law. Their rights pass at the moment of death (Art. 777). Marriage to an heir or to a decedent’s child does not by itself make one a successor (*Rosales*, *Ining*). Those who do succeed may deal with their ideal shares, subject to the rights of the others and the settlement of the estate (*Opulencia*, *Lee*).
