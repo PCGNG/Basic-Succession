@@ -12,6 +12,7 @@
       --primary: #1a4b84;
       --accent: #e89bb8;
       --accent-dark: #c96f93;
+      --royal-blue: #4169e1;
       --text-main: #1b2a41;
       --text-muted: #5c6f82;
       --border: #cbd8e6;
@@ -108,7 +109,6 @@
       border-color: var(--accent);
     }
 
-    /* Open in New Tab link button */
     .open-tab-btn {
       display: inline-flex;
       align-items: center;
@@ -129,12 +129,12 @@
       border-color: var(--primary);
     }
 
-    /* Persistent User Highlight */
+    /* Persistent Highlights */
     mark.user-highlight {
-      background: #fef08a;
+      background: #fff176;
       color: #1b2a41;
       border-radius: 2px;
-      padding: 0 1px;
+      padding: 0 2px;
       cursor: pointer;
     }
 
@@ -202,9 +202,7 @@
       border-bottom: 2px solid var(--accent);
     }
 
-    .ov-title:first-child {
-      margin-top: 0;
-    }
+    .ov-title:first-child { margin-top: 0; }
 
     .ov-chapter {
       color: var(--accent-dark);
@@ -358,11 +356,12 @@
       align-items: center;
       justify-content: center;
     }
-    .icon-btn:hover {
-      background: rgba(26, 75, 132, 0.08);
-    }
-    .icon-btn.starred {
-      color: #4169e1;
+    .icon-btn:hover { background: rgba(26, 75, 132, 0.08); }
+    .icon-btn.starred,
+    .icon-btn.bm-btn.bookmarked,
+    .icon-btn.note-icon-btn.has-note {
+      color: var(--royal-blue);
+      background: transparent;
     }
     .icon-btn.bm-btn svg,
     .icon-btn.note-icon-btn svg {
@@ -371,11 +370,6 @@
       fill: currentColor;
       display: block;
     }
-    .icon-btn.bm-btn.bookmarked,
-    .icon-btn.note-icon-btn.has-note {
-      color: #4169e1;
-      background: transparent;
-    }
 
     .collapsed > .part-content,
     .collapsed > .topic-content,
@@ -383,10 +377,8 @@
       display: none;
     }
 
-    /* Digest Card (Light Theme matching previous colors & 1st pane size) */
-    .digest-card {
-      text-align: left;
-    }
+    /* Digest Card */
+    .digest-card { text-align: left; }
 
     .digest-topic-label {
       color: var(--digest-topic);
@@ -441,11 +433,9 @@
       line-height: 1.6;
     }
 
-    .digest-section-body p {
-      margin: 0 0 10px 0;
-    }
+    .digest-section-body p { margin: 0 0 10px 0; }
 
-    /* Tables (Markdown, TSV, and Pasted Rich HTML) */
+    /* Tables */
     .md-table-wrap,
     .rich-digest table {
       overflow-x: auto;
@@ -589,6 +579,7 @@
     <div class="pane-header">
       <span>Syllabus (JD 222)</span>
       <div class="meta-bar">
+        <button id="jumpLastReadBtn" title="Go to last read case">↩ Last Read</button>
         <button id="jumpBookmarkBtn" title="Jump to bookmarked case">🔖 Bookmark</button>
         <span id="repoLabel" style="font-size:0.75rem;color:#5c6f82;">Basic-Succession</span>
       </div>
@@ -604,7 +595,8 @@
     <div class="pane-header">
       <span id="overviewTitle">Topic Overview</span>
       <div class="meta-bar">
-        <button id="highlightOverviewBtn" title="Highlight selected text (saved automatically)">🖍 Highlight</button>
+        <button id="highlightOverviewBtn" title="Highlight selected text (or press H)">Highlight</button>
+        <button id="clearOverviewHlBtn" title="Clear highlights in this overview">Clear</button>
         <a id="openTopicPdfTabBtn" class="open-tab-btn" href="#" target="_blank" rel="noopener noreferrer" style="display:none;" title="Open topic PDF in a new tab">↗ Open in New Tab</a>
       </div>
     </div>
@@ -618,7 +610,8 @@
     <div class="pane-header">
       <span id="digestTitle">Case Digest</span>
       <div class="meta-bar">
-        <button id="highlightDigestBtn" title="Highlight selected text (saved automatically)">🖍 Highlight</button>
+        <button id="highlightDigestBtn" title="Highlight selected text (or press H)">Highlight</button>
+        <button id="clearDigestHlBtn" title="Clear highlights in this digest">Clear</button>
         <button id="pasteRichBtn" title="Paste formatted digest (keeps bold, italics & tables)">📋 Paste</button>
         <button id="casePdfToggleBtn" title="Toggle PDF for this case">📄 PDF</button>
         <a id="openCasePdfTabBtn" class="open-tab-btn" href="#" target="_blank" rel="noopener noreferrer" style="display:none;" title="Open case PDF in a new tab">↗ Open in New Tab</a>
@@ -653,6 +646,7 @@
   state.richDigests = state.richDigests || {};
   state.overviewHighlights = state.overviewHighlights || {};
   state.digestHighlights = state.digestHighlights || {};
+  state.lastReadId = state.lastReadId || null;
 
   function saveState() {
     localStorage.setItem(STORAGE_KEY, JSON.stringify(state));
@@ -733,13 +727,11 @@
       const lines = block.trim().split("\n").map(l => l.trim()).filter(Boolean);
       if (!lines.length) return;
 
-      // Dividers
       if (lines.length === 1 && /^(-{3,}|—{1,})$/.test(lines[0])) {
         out.push(`<hr class="ov-divider" />`);
         return;
       }
 
-      // Tables
       if (lines.length >= 2 && lines.every(l => l.includes("|"))) {
         out.push(renderDelimitedTable(lines, "|"));
         return;
@@ -777,15 +769,12 @@
           !/[.?!;]$/.test(line) &&
           (/^(TITLE|BOOK|PART|CHAPTER|SECTION)\s+/i.test(lines[idx - 1]) || /^[A-Z0-9\s,.\-–—():&/]+$/.test(lines[idx - 1]));
 
-        if (isTitleOrBook) {
+        if (isTitleOrBook || isAllCapsHeading) {
           flushPara();
           out.push(`<div class="ov-title">${escapeHtml(line)}</div>`);
         } else if (isChapterOrSection) {
           flushPara();
           out.push(`<div class="ov-chapter">${escapeHtml(line)}</div>`);
-        } else if (isAllCapsHeading) {
-          flushPara();
-          out.push(`<div class="ov-title">${escapeHtml(line)}</div>`);
         } else if (isShortSubheadAfterHeader) {
           flushPara();
           out.push(`<div class="ov-subhead">${escapeHtml(line)}</div>`);
@@ -860,7 +849,7 @@
     return html;
   }
 
-  // Persistent Highlighting Helpers
+  // Persistent Highlighting Helpers (Property & Land Law style)
   function savePaneHighlights(containerEl, storeObj, key) {
     if (!key || !containerEl) return;
     const marks = Array.from(containerEl.querySelectorAll("mark.user-highlight"))
@@ -912,7 +901,6 @@
       sel.removeAllRanges();
       savePaneHighlights(containerEl, storeObj, key);
     } catch {
-      // Fallback: highlight selected text via saved phrase matching
       const text = sel.toString().trim();
       sel.removeAllRanges();
       if (text) {
@@ -934,6 +922,18 @@
         savePaneHighlights(containerEl, storeObj, getKeyFn());
       }
     });
+  }
+
+  function clearHighlightsInPane(containerEl, storeObj, key) {
+    if (!key || !containerEl) return;
+    containerEl.querySelectorAll("mark.user-highlight").forEach(mark => {
+      const parent = mark.parentNode;
+      while (mark.firstChild) parent.insertBefore(mark.firstChild, mark);
+      parent.removeChild(mark);
+      parent.normalize();
+    });
+    delete storeObj[key];
+    saveState();
   }
 
   function updateProgress() {
@@ -1044,9 +1044,7 @@
         updateNoteButton();
         updateSyllabusNoteIcon(caseObj.id);
       });
-      if (openNotes) {
-        textarea.focus();
-      }
+      if (openNotes) textarea.focus();
     }
     updateNoteButton();
   }
@@ -1065,6 +1063,9 @@
 
   async function loadCaseDigest(caseObj, openNotes = false) {
     currentCase = caseObj;
+    state.lastReadId = caseObj.id;
+    saveState();
+
     const titleEl = document.getElementById("digestTitle");
     const container = document.getElementById("digestContainer");
     const openCaseTabBtn = document.getElementById("openCasePdfTabBtn");
@@ -1116,6 +1117,23 @@
     }
     appendRichPastePanel(container, caseObj);
     appendNotePanel(container, caseObj, openNotes);
+  }
+
+  function jumpToCase(caseObj) {
+    if (!caseObj) return;
+    const el = document.querySelector(`.case-item[data-id="${CSS.escape(caseObj.id)}"]`);
+    if (el) {
+      let parent = el.parentElement;
+      while (parent) {
+        if (parent.classList && parent.classList.contains("collapsed")) {
+          parent.classList.remove("collapsed");
+        }
+        parent = parent.parentElement;
+      }
+      el.scrollIntoView({ behavior: "smooth", block: "center" });
+    }
+    loadOverview(caseObj.topicTitle);
+    loadCaseDigest(caseObj);
   }
 
   function updateReadButton() {
@@ -1316,29 +1334,34 @@
     document.querySelectorAll(".part-block, .topic-block, .subtopic-block").forEach(el => el.classList.add("collapsed"));
   };
 
+  document.getElementById("jumpLastReadBtn").onclick = () => {
+    const last = allCases.find(c => c.id === state.lastReadId);
+    if (!last) {
+      alert("No last read case recorded yet.");
+      return;
+    }
+    jumpToCase(last);
+  };
+
   document.getElementById("jumpBookmarkBtn").onclick = () => {
     const bookmarkedCase = allCases.find(c => state.bookmarked[c.id]);
     if (!bookmarkedCase) {
       alert("No case is bookmarked yet. Click the bookmark icon next to any case to mark where you left off.");
       return;
     }
-    const el = document.querySelector(`.case-item[data-id="${CSS.escape(bookmarkedCase.id)}"]`);
-    if (el) {
-      let parent = el.parentElement;
-      while (parent) {
-        if (parent.classList && parent.classList.contains("collapsed")) {
-          parent.classList.remove("collapsed");
-        }
-        parent = parent.parentElement;
-      }
-      el.scrollIntoView({ behavior: "smooth", block: "center" });
-    }
-    loadOverview(bookmarkedCase.topicTitle);
-    loadCaseDigest(bookmarkedCase);
+    jumpToCase(bookmarkedCase);
   };
 
   document.getElementById("highlightOverviewBtn").onclick = () => {
     highlightSelectionInPane(
+      document.getElementById("overviewContainer"),
+      state.overviewHighlights,
+      currentTopicTitle
+    );
+  };
+
+  document.getElementById("clearOverviewHlBtn").onclick = () => {
+    clearHighlightsInPane(
       document.getElementById("overviewContainer"),
       state.overviewHighlights,
       currentTopicTitle
@@ -1353,6 +1376,32 @@
       currentCase.id
     );
   };
+
+  document.getElementById("clearDigestHlBtn").onclick = () => {
+    if (!currentCase) return;
+    clearHighlightsInPane(
+      document.getElementById("digestContainer"),
+      state.digestHighlights,
+      currentCase.id
+    );
+  };
+
+  // Keyboard shortcut: press 'H' while text is selected in middle or right pane
+  document.addEventListener("keydown", (e) => {
+    if (e.key.toLowerCase() !== "h" || e.metaKey || e.ctrlKey || e.altKey) return;
+    const tag = (e.target.tagName || "").toLowerCase();
+    if (tag === "input" || tag === "textarea" || e.target.isContentEditable) return;
+    const sel = window.getSelection();
+    if (!sel || sel.isCollapsed || !sel.rangeCount) return;
+    const node = sel.getRangeAt(0).commonAncestorContainer;
+    const ov = document.getElementById("overviewContainer");
+    const dg = document.getElementById("digestContainer");
+    if (ov.contains(node)) {
+      highlightSelectionInPane(ov, state.overviewHighlights, currentTopicTitle);
+    } else if (currentCase && dg.contains(node)) {
+      highlightSelectionInPane(dg, state.digestHighlights, currentCase.id);
+    }
+  });
 
   bindHighlightRemoval(
     document.getElementById("overviewContainer"),
@@ -1382,9 +1431,7 @@
     if (!panel) return;
     const isOpening = panel.style.display === "none";
     panel.style.display = isOpening ? "block" : "none";
-    if (isOpening) {
-      document.getElementById("digestContainer").scrollTop = 0;
-    }
+    if (isOpening) document.getElementById("digestContainer").scrollTop = 0;
   };
 
   document.getElementById("fontUpBtn").onclick = () => {
