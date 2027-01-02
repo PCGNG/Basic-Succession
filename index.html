@@ -595,13 +595,14 @@
     <div class="pane-header">
       <span id="overviewTitle">Topic Overview</span>
       <div class="meta-bar">
+        <button id="topicPdfToggleBtn" title="Toggle PDF study notes for this topic">📄 PDF</button>
+        <a id="openTopicPdfTabBtn" class="open-tab-btn" href="#" target="_blank" rel="noopener noreferrer" style="display:none;" title="Open topic PDF in a new tab">↗ Open in New Tab</a>
         <button id="highlightOverviewBtn" title="Highlight selected text (or press H)">Highlight</button>
         <button id="clearOverviewHlBtn" title="Clear highlights in this overview">Clear</button>
-        <a id="openTopicPdfTabBtn" class="open-tab-btn" href="#" target="_blank" rel="noopener noreferrer" style="display:none;" title="Open topic PDF in a new tab">↗ Open in New Tab</a>
       </div>
     </div>
     <div class="pane-body" id="overviewContainer">
-      <p class="empty-state">Select a topic or subtopic on the left to load its overview from <code>Overviews/</code> or PDF from <code>PDFs/</code>.</p>
+      <p class="empty-state">Select a topic or subtopic on the left to load its overview from <code>Overviews/</code> or PDF study notes from <code>PDFs/</code>.</p>
     </div>
   </div>
 
@@ -849,7 +850,7 @@
     return html;
   }
 
-  // Persistent Highlighting Helpers (Property & Land Law style)
+  // Persistent Highlighting Helpers
   function savePaneHighlights(containerEl, storeObj, key) {
     if (!key || !containerEl) return;
     const marks = Array.from(containerEl.querySelectorAll("mark.user-highlight"))
@@ -954,6 +955,11 @@
 
   function buildCaseId(partTitle, topicTitle, subTitle, caseTitle) {
     return `${partTitle}::${topicTitle}::${subTitle || ""}::${caseTitle}`;
+  }
+
+  function syncTopicPdfButtons() {
+    document.getElementById("pdfToggleBtn").classList.toggle("active", pdfMode);
+    document.getElementById("topicPdfToggleBtn").classList.toggle("active", pdfMode);
   }
 
   async function loadOverview(topicTitle) {
@@ -1414,9 +1420,16 @@
     () => (currentCase ? currentCase.id : null)
   );
 
-  document.getElementById("pdfToggleBtn").onclick = (e) => {
+  // Both top-bar "PDFs" and middle-pane "📄 PDF" toggle the middle pane PDF view in sync
+  document.getElementById("pdfToggleBtn").onclick = () => {
     pdfMode = !pdfMode;
-    e.target.classList.toggle("active", pdfMode);
+    syncTopicPdfButtons();
+    if (currentTopicTitle) loadOverview(currentTopicTitle);
+  };
+
+  document.getElementById("topicPdfToggleBtn").onclick = () => {
+    pdfMode = !pdfMode;
+    syncTopicPdfButtons();
     if (currentTopicTitle) loadOverview(currentTopicTitle);
   };
 
