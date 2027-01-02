@@ -567,7 +567,7 @@
     <span class="progress-pill" id="progressPill">0 / 0 Read</span>
     <button id="expandAllBtn" title="Expand All">Expand All</button>
     <button id="collapseAllBtn" title="Collapse All">Collapse All</button>
-    <button id="pdfToggleBtn" title="Toggle Topic PDFs in middle pane">PDFs</button>
+    <button id="pdfToggleBtn" title="Toggle Notes PDFs in middle pane">Notes</button>
     <button id="fontDownBtn" title="Decrease font size">A-</button>
     <button id="fontUpBtn" title="Increase font size">A+</button>
   </div>
@@ -590,19 +590,19 @@
     </div>
   </div>
 
-  <!-- MIDDLE PANE: OVERVIEW / PDF -->
+  <!-- MIDDLE PANE: OVERVIEW / NOTES PDF -->
   <div class="pane pane-middle">
     <div class="pane-header">
       <span id="overviewTitle">Topic Overview</span>
       <div class="meta-bar">
-        <button id="topicPdfToggleBtn" title="Toggle PDF study notes for this topic">📄 PDF</button>
-        <a id="openTopicPdfTabBtn" class="open-tab-btn" href="#" target="_blank" rel="noopener noreferrer" style="display:none;" title="Open topic PDF in a new tab">↗ Open in New Tab</a>
+        <button id="topicPdfToggleBtn" title="Toggle PDF study notes for this topic">Notes</button>
+        <a id="openTopicPdfTabBtn" class="open-tab-btn" href="#" target="_blank" rel="noopener noreferrer" style="display:none;" title="Open topic notes PDF in a new tab">↗ Open in New Tab</a>
         <button id="highlightOverviewBtn" title="Highlight selected text (or press H)">Highlight</button>
         <button id="clearOverviewHlBtn" title="Clear highlights in this overview">Clear</button>
       </div>
     </div>
     <div class="pane-body" id="overviewContainer">
-      <p class="empty-state">Select a topic or subtopic on the left to load its overview from <code>Overviews/</code> or PDF study notes from <code>PDFs/</code>.</p>
+      <p class="empty-state">Select a topic or subtopic on the left to load its overview from <code>Overviews/</code> or notes PDF from <code>PDFs/</code>.</p>
     </div>
   </div>
 
@@ -970,7 +970,7 @@
     const clean = sanitizeFilename(topicTitle);
 
     if (pdfMode) {
-      titleEl.textContent = `PDF: ${topicTitle}`;
+      titleEl.textContent = `Notes: ${topicTitle}`;
       const pdfUrl = encodeURI(`PDFs/${clean}.pdf`);
       openTabBtn.href = pdfUrl;
       openTabBtn.style.display = "inline-flex";
@@ -1420,7 +1420,7 @@
     () => (currentCase ? currentCase.id : null)
   );
 
-  // Both top-bar "PDFs" and middle-pane "📄 PDF" toggle the middle pane PDF view in sync
+  // Both top-bar "Notes" and middle-pane "Notes" toggle the middle pane Notes PDF view in sync
   document.getElementById("pdfToggleBtn").onclick = () => {
     pdfMode = !pdfMode;
     syncTopicPdfButtons();
